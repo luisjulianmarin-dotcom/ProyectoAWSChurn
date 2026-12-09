@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monitor Churn & Sentimiento | AWS API Gateway</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #111827;
+      --card: #1e293b;
+      --card-hover: #26354d;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --danger: #f87171;
+      --danger-bg: rgba(248, 113, 113, 0.14);
+      --ok: #4ade80;
+      --ok-bg: rgba(74, 222, 128, 0.14);
+      --warn: #fbbf24;
+      --warn-bg: rgba(251, 191, 36, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #172554 0%, var(--bg) 45%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 28px 20px 60px;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand h1 {
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+
+    .api-config {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: 10px;
+    }
+
+    .api-config label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .api-config input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 10px;
+      border-radius: 7px;
+      font-size: 0.85rem;
+      width: 380px;
+      outline: none;
+    }
+
+    .api-config input:focus {
+      border-color: var(--accent);
+    }
+
+    /* Tarjetas selectoras principales */
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+
+    .hub-card {
+      background: linear-gradient(145deg, var(--card), var(--surface));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+      text-align: left;
+      color: inherit;
+      width: 100%;
+    }
+
+    .hub-card:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(145deg, var(--card-hover), var(--surface));
+      border-color: var(--accent);
+    }
+
+    .hub-card.active {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent), 0 12px 28px -12px rgba(56, 189, 248, 0.35);
+    }
+
+    .hub-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .badge.indigo {
+      background: rgba(129, 140, 248, 0.14);
+      color: var(--accent-2);
+      border-color: rgba(129, 140, 248, 0.3);
+    }
+
+    .hub-card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .hub-card p {
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.45;
+    }
+
+    /* Panel de vista activa */
+    .view-panel {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.65);
+    }
+
+    .view-panel.active {
+      display: block;
+      animation: fadeIn 0.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .view-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .view-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    .btn-back {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 7px 13px;
+      border-radius: 9px;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .btn-back:hover {
+      color: var(--text);
+      border-color: var(--text);
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    input, select {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 9px 12px;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--accent);
+    }
+
+    .btn {
+      background: var(--accent);
+      color: #082f49;
+      border: none;
+      padding: 9px 15px;
+      border-radius: 9px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: filter 0.15s ease;
+    }
+
+    .btn:hover {
+      filter: brightness(1.08);
+    }
+
+    .btn.secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn.secondary:hover {
+      border-color: var(--accent);
+    }
+
+    .status-text {
+      margin-left: auto;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* KPIs */
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .kpi span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .kpi strong {
+      font-size: 1.25rem;
+    }
+
+    /* Tabla */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid rgba(51, 65, 85, 0.65);
+      white-space: nowrap;
+    }
+
+    th {
+      background: var(--card);
+      color: #e2e8f0;
+      font-weight: 600;
+      position: sticky;
+      top: 0;
+    }
+
+    tr:hover td {
+      background: rgba(56, 189, 248, 0.05);
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
+
+    .pill-riesgo {
+      background: var(--danger-bg);
+      color: var(--danger);
+    }
+
+    .pill-ok {
+      background: var(--ok-bg);
+      color: var(--ok);
+    }
+
+    .pill-neg {
+      background: var(--danger-bg);
+      color: var(--danger);
+    }
+
+    .pill-pos {
+      background: var(--ok-bg);
+      color: var(--ok);
+    }
+
+    .pill-neu {
+      background: var(--warn-bg);
+      color: var(--warn);
+    }
+
+    .empty {
+      text-align: center;
+      padding: 32px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>Analítica de Churn & Sentimiento de Tickets</h1>
+        <p>Selecciona el módulo de consulta conectado a tu Amazon API Gateway</p>
+      </div>
+      <div class="api-config">
+        <label for="api-url">API URL:</label>
+        <input
+          id="api-url"
+          type="text"
+          value="https://pq4i4hksvj.execute-api.us-east-1.amazonaws.com"
+          placeholder="https://pq4i4hksvj.execute-api.us-east-1.amazonaws.com"
+        />
+      </div>
+    </header>
+
+    <!-- Dos opciones principales de consulta -->
+    <section class="hub-grid">
+      <button class="hub-card active" id="card-clientes" onclick="abrirVista('clientes')">
+        <div class="hub-top">
+          <span class="badge">Tabla ChurnPredictions</span>
+          <span>→</span>
+        </div>
+        <h2>Consulta de Clientes</h2>
+        <p>Explora todos los clientes, filtra por riesgo de churn o plan, y consulta un ID específico.</p>
+      </button>
+
+      <button class="hub-card" id="card-tickets" onclick="abrirVista('tickets')">
+        <div class="hub-top">
+          <span class="badge indigo">Tabla TicketSentiments</span>
+          <span>→</span>
+        </div>
+        <h2>Consulta de Tickets</h2>
+        <p>Revisa los tickets de soporte, su sentimiento y puntuación, o filtra por cliente.</p>
+      </button>
+    </section>
+
+    <!-- VISTA 1: CLIENTES -->
+    <section class="view-panel active" id="vista-clientes">
+      <div class="view-header">
+        <div class="view-title">Consulta de Clientes (ChurnPredictions)</div>
+        <button class="btn-back" onclick="abrirVista('tickets')">Ir a Consulta de Tickets →</button>
+      </div>
+
+      <div class="toolbar">
+        <input
+          id="filtro-cliente-id"
+          type="text"
+          placeholder="ID cliente (ej. C0004) o texto"
+          style="width: 210px;"
+        />
+        <select id="filtro-plan">
+          <option value="">Todos los planes</option>
+          <option value="basico">Básico</option>
+          <option value="estandar">Estándar</option>
+          <option value="premium">Premium</option>
+        </select>
+        <select id="filtro-riesgo">
+          <option value="">Todos (Riesgo 0 y 1)</option>
+          <option value="1">Solo en riesgo (1)</option>
+          <option value="0">Sin riesgo (0)</option>
+        </select>
+        <button class="btn" onclick="cargarClientes()">Consultar</button>
+        <button class="btn secondary" onclick="limpiarFiltrosClientes()">Limpiar</button>
+        <span class="status-text" id="estado-clientes">Listo</span>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi">
+          <span>Clientes listados</span>
+          <strong id="kpi-total-clientes">0</strong>
+        </div>
+        <div class="kpi">
+          <span>En riesgo (predicción = 1)</span>
+          <strong id="kpi-en-riesgo">0</strong>
+        </div>
+        <div class="kpi">
+          <span>Prob. final promedio</span>
+          <strong id="kpi-prob-prom">0.000</strong>
+        </div>
+        <div class="kpi">
+          <span>Polaridad neta promedio</span>
+          <strong id="kpi-pol-prom">0.000</strong>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Cliente ID</th>
+              <th>Plan</th>
+              <th>Predicción</th>
+              <th>Prob. Base</th>
+              <th>Polaridad Neta</th>
+              <th>Prob. Final</th>
+              <th>Horas / mes</th>
+              <th>Antigüedad</th>
+              <th>Tickets</th>
+              <th>Engagement</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-clientes">
+            <tr><td colspan="10" class="empty">Haz clic en "Consultar" para cargar los clientes.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- VISTA 2: TICKETS -->
+    <section class="view-panel" id="vista-tickets">
+      <div class="view-header">
+        <div class="view-title">Consulta de Tickets de Soporte (TicketSentiments)</div>
+        <button class="btn-back" onclick="abrirVista('clientes')">← Ir a Consulta de Clientes</button>
+      </div>
+
+      <div class="toolbar">
+        <input
+          id="filtro-ticket-cliente"
+          type="text"
+          placeholder="Filtrar por cliente_id (ej. C0004)"
+          style="width: 220px;"
+        />
+        <select id="filtro-sentimiento">
+          <option value="">Todos los sentimientos</option>
+          <option value="negative">Negative</option>
+          <option value="neutral">Neutral</option>
+          <option value="positive">Positive</option>
+        </select>
+        <select id="limite-tickets">
+          <option value="20">Límite: 20</option>
+          <option value="50" selected>Límite: 50</option>
+          <option value="100">Límite: 100</option>
+        </select>
+        <button class="btn" onclick="cargarTickets()">Consultar Tickets</button>
+        <button class="btn secondary" onclick="limpiarFiltrosTickets()">Limpiar</button>
+        <span class="status-text" id="estado-tickets">Listo</span>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi">
+          <span>Tickets listados</span>
+          <strong id="kpi-total-tickets">0</strong>
+        </div>
+        <div class="kpi">
+          <span>Negativos</span>
+          <strong id="kpi-tickets-neg">0</strong>
+        </div>
+        <div class="kpi">
+          <span>Positivos</span>
+          <strong id="kpi-tickets-pos">0</strong>
+        </div>
+        <div class="kpi">
+          <span>Score promedio</span>
+          <strong id="kpi-score-prom">0.000</strong>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Ticket ID</th>
+              <th>Cliente ID</th>
+              <th>Fecha</th>
+              <th>Categoría</th>
+              <th>Estado</th>
+              <th>Sentimiento</th>
+              <th>Score</th>
+              <th>Comentario</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-tickets">
+            <tr><td colspan="8" class="empty">Haz clic en "Consultar Tickets" para ver los registros.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    let clientesCargados = false;
+    let ticketsCargados = false;
+
+    function getBaseUrl() {
+      return document.getElementById("api-url").value.trim().replace(/\/+$/, "");
+    }
+
+    function abrirVista(vista) {
+      const esClientes = vista === "clientes";
+
+      document.getElementById("card-clientes").classList.toggle("active", esClientes);
+      document.getElementById("card-tickets").classList.toggle("active", !esClientes);
+
+      document.getElementById("vista-clientes").classList.toggle("active", esClientes);
+      document.getElementById("vista-tickets").classList.toggle("active", !esClientes);
+
+      if (esClientes && !clientesCargados) {
+        cargarClientes();
+      } else if (!esClientes && !ticketsCargados) {
+        cargarTickets();
+      }
+    }
+
+    function fmtNum(val, dec = 4) {
+      if (val === null || val === undefined || val === "") return "-";
+      const num = Number(val);
+      return Number.isNaN(num) ? val : num.toFixed(dec);
+    }
+
+    function escapar(texto) {
+      if (texto === null || texto === undefined) return "";
+      return String(texto)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    async function cargarClientes() {
+      const baseUrl = getBaseUrl();
+      const estado = document.getElementById("estado-clientes");
+      const tbody = document.getElementById("tbody-clientes");
+
+      if (!baseUrl || baseUrl.includes("TU-URL-DE-API-GATEWAY")) {
+        estado.textContent = "Ingresa una URL válida de API Gateway arriba.";
+        return;
+      }
+
+      const idBuscado = document.getElementById("filtro-cliente-id").value.trim().toUpperCase();
+      const planFiltro = document.getElementById("filtro-plan").value;
+      const riesgoFiltro = document.getElementById("filtro-riesgo").value;
+
+      estado.textContent = "Consultando clientes...";
+      tbody.innerHTML = `<tr><td colspan="10" class="empty">Cargando datos...</td></tr>`;
+
+      try {
+        let items = [];
+
+        // Si escriben un ID exacto tipo C0004, intenta /clientes/{id}; si no, trae /clientes
+        if (/^C\d+$/i.test(idBuscado)) {
+          const resp = await fetch(`${baseUrl}/clientes/${encodeURIComponent(idBuscado)}`);
+          if (resp.status === 404) {
+            items = [];
+          } else {
+            if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+            const data = await resp.json();
+            items = data.item ? [data.item] : [];
+          }
+        } else {
+          const params = new URLSearchParams();
+          if (riesgoFiltro === "1") params.set("solo_riesgo", "1");
+          const query = params.toString() ? `?${params.toString()}` : "";
+          const resp = await fetch(`${baseUrl}/clientes${query}`);
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          const data = await resp.json();
+          items = data.items || [];
+        }
+
+        // Filtros adicionales en cliente
+        if (idBuscado && !/^C\d+$/i.test(idBuscado)) {
+          items = items.filter((r) =>
+            String(r.cliente_id || "").toUpperCase().includes(idBuscado)
+          );
+        }
+        if (planFiltro) {
+          items = items.filter((r) => String(r.plan || "").toLowerCase() === planFiltro);
+        }
+        if (riesgoFiltro === "0") {
+          items = items.filter((r) => Number(r.prediccion_churn_final) === 0);
+        }
+
+        clientesCargados = true;
+        actualizarKpisClientes(items);
+
+        if (!items.length) {
+          tbody.innerHTML = `<tr><td colspan="10" class="empty">No se encontraron clientes con esos filtros.</td></tr>`;
+          estado.textContent = "0 resultados";
+          return;
+        }
+
+        tbody.innerHTML = items.map((r) => {
+          const pred = Number(r.prediccion_churn_final);
+          const pillPred = pred === 1
+            ? `<span class="pill pill-riesgo">1 · Riesgo</span>`
+            : `<span class="pill pill-ok">0 · Retenido</span>`;
+
+          return `
+            <tr>
+              <td><strong>${escapar(r.cliente_id)}</strong></td>
+              <td>${escapar(r.plan)}</td>
+              <td>${pillPred}</td>
+              <td>${fmtNum(r.probabilidad_churn, 4)}</td>
+              <td>${fmtNum(r.polaridad_neta_prom, 4)}</td>
+              <td><strong>${fmtNum(r.probabilidad_churn_final, 4)}</strong></td>
+              <td>${fmtNum(r.uso_horas_mes, 2)}</td>
+              <td>${fmtNum(r.antiguedad_meses, 1)}</td>
+              <td>${escapar(r.tickets_soporte ?? 0)}</td>
+              <td>${fmtNum(r.engagement, 3)}</td>
+            </tr>
+          `;
+        }).join("");
+
+        estado.textContent = `${items.length} clientes mostrados`;
+      } catch (err) {
+        estado.textContent = `Error: ${err.message}`;
+        tbody.innerHTML = `<tr><td colspan="10" class="empty">Error al consultar API Gateway: ${escapar(err.message)}</td></tr>`;
+      }
+    }
+
+    function actualizarKpisClientes(items) {
+      document.getElementById("kpi-total-clientes").textContent = items.length;
+      const enRiesgo = items.filter((r) => Number(r.prediccion_churn_final) === 1).length;
+      document.getElementById("kpi-en-riesgo").textContent = enRiesgo;
+
+      const probs = items.map((r) => Number(r.probabilidad_churn_final)).filter((n) => !Number.isNaN(n));
+      const pols = items.map((r) => Number(r.polaridad_neta_prom)).filter((n) => !Number.isNaN(n));
+
+      const promProb = probs.length ? probs.reduce((a, b) => a + b, 0) / probs.length : 0;
+      const promPol = pols.length ? pols.reduce((a, b) => a + b, 0) / pols.length : 0;
+
+      document.getElementById("kpi-prob-prom").textContent = promProb.toFixed(3);
+      document.getElementById("kpi-pol-prom").textContent = promPol.toFixed(3);
+    }
+
+    function limpiarFiltrosClientes() {
+      document.getElementById("filtro-cliente-id").value = "";
+      document.getElementById("filtro-plan").value = "";
+      document.getElementById("filtro-riesgo").value = "";
+      cargarClientes();
+    }
+
+    async function cargarTickets() {
+      const baseUrl = getBaseUrl();
+      const estado = document.getElementById("estado-tickets");
+      const tbody = document.getElementById("tbody-tickets");
+
+      if (!baseUrl || baseUrl.includes("TU-URL-DE-API-GATEWAY")) {
+        estado.textContent = "Ingresa una URL válida de API Gateway arriba.";
+        return;
+      }
+
+      const clienteId = document.getElementById("filtro-ticket-cliente").value.trim().toUpperCase();
+      const sentimientoFiltro = document.getElementById("filtro-sentimiento").value.toLowerCase();
+      const limite = document.getElementById("limite-tickets").value;
+
+      estado.textContent = "Consultando tickets...";
+      tbody.innerHTML = `<tr><td colspan="8" class="empty">Cargando tickets...</td></tr>`;
+
+      try {
+        const url = clienteId
+          ? `${baseUrl}/tickets/${encodeURIComponent(clienteId)}`
+          : `${baseUrl}/tickets?limit=${encodeURIComponent(limite)}`;
+
+        const resp = await fetch(url);
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.json();
+        let items = data.items || [];
+
+        if (sentimientoFiltro) {
+          items = items.filter((t) => String(t.sentimiento || "").toLowerCase() === sentimientoFiltro);
+        }
+
+        ticketsCargados = true;
+        actualizarKpisTickets(items);
+
+        if (!items.length) {
+          tbody.innerHTML = `<tr><td colspan="8" class="empty">No se encontraron tickets con esos filtros.</td></tr>`;
+          estado.textContent = "0 tickets";
+          return;
+        }
+
+        tbody.innerHTML = items.map((t) => {
+          const sent = String(t.sentimiento || "").toLowerCase();
+          let pillClass = "pill-neu";
+          if (sent === "negative") pillClass = "pill-neg";
+          else if (sent === "positive") pillClass = "pill-pos";
+
+          return `
+            <tr>
+              <td>${escapar(t.ticket_id)}</td>
+              <td><strong>${escapar(t.cliente_id)}</strong></td>
+              <td>${escapar(t.fecha)}</td>
+              <td>${escapar(t.categoria)}</td>
+              <td>${escapar(t.estado)}</td>
+              <td><span class="pill ${pillClass}">${escapar(t.sentimiento)}</span></td>
+              <td>${fmtNum(t.score_sentimiento, 4)}</td>
+              <td style="white-space: normal; min-width: 260px;">${escapar(t.comentario)}</td>
+            </tr>
+          `;
+        }).join("");
+
+        estado.textContent = `${items.length} tickets mostrados`;
+      } catch (err) {
+        estado.textContent = `Error: ${err.message}`;
+        tbody.innerHTML = `<tr><td colspan="8" class="empty">Error al consultar API Gateway: ${escapar(err.message)}</td></tr>`;
+      }
+    }
+
+    function actualizarKpisTickets(items) {
+      document.getElementById("kpi-total-tickets").textContent = items.length;
+      const neg = items.filter((t) => String(t.sentimiento || "").toLowerCase() === "negative").length;
+      const pos = items.filter((t) => String(t.sentimiento || "").toLowerCase() === "positive").length;
+      document.getElementById("kpi-tickets-neg").textContent = neg;
+      document.getElementById("kpi-tickets-pos").textContent = pos;
+
+      const scores = items.map((t) => Number(t.score_sentimiento)).filter((n) => !Number.isNaN(n));
+      const promScore = scores.length ? scores.reduce((a, b) => a + b, 0) / scores.length : 0;
+      document.getElementById("kpi-score-prom").textContent = promScore.toFixed(3);
+    }
+
+    function limpiarFiltrosTickets() {
+      document.getElementById("filtro-ticket-cliente").value = "";
+      document.getElementById("filtro-sentimiento").value = "";
+      cargarTickets();
+    }
+  </script>
+</body>
+</html>
