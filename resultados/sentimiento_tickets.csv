@@ -1,0 +1,996 @@
+ticket_id,cliente_id,fecha,categoria,estado,comentario,sentimiento,score_sentimiento
+1,C0004,2026-01-14,cuenta,cerrado,"PÉSIMO SERVICIO, NO PUEDO CAMBIAR EL CORREO REGISTRADO. PAGO TODOS LOS MESES PARA ESTO.",negative,0.903334
+2,C0004,2026-01-14,cuenta,cerrado,De verdad estoy cansado de esto: me pide verificar la cuenta cada vez que entro. Espero que esta vez sí respondan.,negative,0.898481
+3,C0004,2026-04-19,otro,cerrado,"Otra vez lo mismo, me sale publicidad aunque tengo un plan pago. Espero que esta vez sí respondan.",negative,0.735854
+4,C0005,2026-03-04,facturación,cerrado,"Cordial saludo, el cobro en mi tarjeta no coincide con el valor del plan. La atención fue amable, pero el problema sigue igual.",negative,0.684269
+5,C0005,2026-03-02,reproducción,cerrado,"estoy muy molesto, la aplicacion se cierra sola cuando abro una lista. nadie me da respuesta.",negative,0.902762
+6,C0006,2026-03-11,facturación,cerrado,"buenas tardes, me llego un cargo que no reconozco. gracias.",positive,0.69173
+7,C0006,2026-03-11,facturación,abierto,"excelente atencion la de ustedes. tuve un inconveniente: no me aplicaron el descuento que me ofrecieron. sigan asi, muy buen servicio.",negative,0.606754
+8,C0007,2026-01-06,otro,cerrado,"Estoy muy molesto, no encuentro varios artistas que antes estaban en el catálogo. Nadie me da respuesta.",negative,0.891752
+9,C0007,2026-05-21,otro,cerrado,"Pésimo servicio, no me aparece la letra de las canciones!! Nadie me da respuesta!!",negative,0.930174
+10,C0007,2026-06-07,cuenta,abierto,"Qué decepción, el plan familiar no me deja agregar a otra persona. Nadie me da respuesta.",negative,0.948022
+11,C0008,2026-06-14,otro,cerrado,"hola, una consulta: el modo carro no se conecta por bluetooth. quedo atento a la respuesta.",neutral,0.76912
+12,C0009,2026-02-19,otro,cerrado,"buenas tardes, las recomendaciones no tienen nada que ver con lo que escucho. gracias.",neutral,0.751484
+13,C0009,2026-01-20,reproducción,abierto,"Hola, se me borraron las listas que tenía guardadas. ¿Qué debo hacer?",negative,0.725675
+14,C0010,2026-01-17,cuenta,cerrado,"Hola, no puedo cambiar el correo registrado. Gracias.",neutral,0.510428
+15,C0013,2026-03-21,cuenta,cerrado,"Inaceptable, no me llega el correo para cambiar la contraseña. Así no vale la pena seguir pagando.",negative,0.943322
+16,C0013,2026-05-20,otro,cerrado,"Cordial saludo, me llegan demasiadas notificaciones. La atención fue amable, pero el problema sigue igual.",negative,0.747205
+17,C0018,2026-04-10,otro,cerrado,"Buenas, el modo carro no se conecta por bluetooth. Quedo atento a la respuesta.",neutral,0.681967
+18,C0020,2026-04-21,otro,abierto,"Estoy muy molesto, no encuentro varios artistas que antes estaban en el catálogo. Espero que esta vez sí respondan.",negative,0.886696
+19,C0021,2026-01-11,reproducción,cerrado,"Buen día, no me deja reproducir en el televisor. ¿Es un problema general o solo de mi cuenta?",negative,0.744812
+20,C0021,2026-04-21,facturación,abierto,"Estoy muy molesto, no me aplicaron el descuento que me ofrecieron. Estoy pensando en pasarme a otra plataforma.",negative,0.890019
+21,C0021,2026-04-05,reproducción,cerrado,"YA NO SÉ QUÉ MÁS HACER, NO ME DEJA REPRODUCIR EN EL TELEVISOR. SI NO LO ARREGLAN CANCELO LA SUSCRIPCIÓN.",negative,0.889877
+22,C0021,2026-05-17,reproducción,cerrado,Es la tercera vez que escribo y nadie resuelve: las descargas no funcionan sin conexión. Muy mal.,negative,0.937133
+23,C0022,2026-03-21,cuenta,cerrado,"Buenas, aparece un dispositivo que no es mío en la cuenta. Quedo atento a la respuesta.",neutral,0.769419
+24,C0022,2026-01-03,otro,cerrado,Llevo días con el mismo problema: no encuentro varios artistas que antes estaban en el catálogo. Pago todos los meses para esto.,negative,0.808458
+25,C0022,2026-06-21,otro,cerrado,"Buenas tardes, la aplicación consume mucha batería. Quedo atento a la respuesta.",neutral,0.523268
+26,C0023,2026-01-06,otro,cerrado,"Buen día, el modo carro no se conecta por bluetooth. La atención fue amable, pero el problema sigue igual.",negative,0.683305
+27,C0024,2026-03-14,facturación,cerrado,"Buen día, me siguen cobrando un plan que ya cambié. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.861264
+28,C0025,2026-05-11,otro,cerrado,De verdad estoy cansado de esto: la aplicación consume mucha batería!! Pago todos los meses para esto!!,negative,0.912819
+29,C0028,2026-01-20,facturación,cerrado,"Hola, me encanta la aplicación. Tuve un inconveniente: el pago aparece rechazado aunque la tarjeta tiene cupo. Gracias, quedó resuelto en minutos.",neutral,0.52396
+30,C0028,2026-04-20,otro,cerrado,"Hola, me encanta la aplicación. Tuve un inconveniente: me llegan demasiadas notificaciones. Ya quedó solucionado, muchas gracias.",neutral,0.417585
+31,C0029,2026-02-27,reproducción,cerrado,"Buenas, la calidad del audio bajó mucho desde la última actualización. Agradezco la información.",positive,0.80314
+32,C0029,2026-01-17,otro,cerrado,"Hola, me llegan demasiadas notificaciones. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.89664
+33,C0030,2026-04-06,otro,cerrado,llevo dias con el mismo problema: me sale publicidad aunque tengo un plan pago. pago todos los meses para esto.,negative,0.722092
+34,C0030,2026-04-13,otro,cerrado,"Hola, una consulta: me llegan demasiadas notificaciones. ¿Qué debo hacer?",negative,0.535152
+35,C0030,2026-06-12,otro,cerrado,"Excelente atención la de ustedes. Les escribo porque el modo carro no se conecta por bluetooth. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.708642
+36,C0030,2026-03-24,facturación,abierto,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: no me ha llegado la factura de este mes. Sigan así, muy buen servicio.",neutral,0.372549
+37,C0031,2026-05-10,reproducción,cerrado,"INACEPTABLE, LA APLICACIÓN SE CIERRA SOLA CUANDO ABRO UNA LISTA. PAGO TODOS LOS MESES PARA ESTO.",negative,0.79818
+38,C0031,2026-06-19,reproducción,abierto,Es la tercera vez que escribo y nadie resuelve: las canciones se quedan cargando y no reproducen. Así no vale la pena seguir pagando.,negative,0.908231
+39,C0031,2026-03-08,otro,cerrado,"Qué decepción, me sale publicidad aunque tengo un plan pago. Así no vale la pena seguir pagando.",negative,0.95777
+40,C0032,2026-02-06,reproducción,cerrado,"Hola, me encanta la aplicación. Les escribo porque las canciones se quedan cargando y no reproducen. Ya quedó solucionado, muchas gracias.",positive,0.63914
+41,C0032,2026-03-20,facturación,cerrado,"Hola, el cobro en mi tarjeta no coincide con el valor del plan. ¿Me pueden indicar cómo resolverlo?",neutral,0.555246
+42,C0033,2026-05-27,cuenta,cerrado,"excelente atencion la de ustedes. tuve un inconveniente: no puedo iniciar sesion desde el celular nuevo. gracias, quedo resuelto en minutos.",neutral,0.510258
+43,C0035,2026-02-24,otro,abierto,"Estoy muy molesto, me sale publicidad aunque tengo un plan pago. Estoy pensando en pasarme a otra plataforma.",negative,0.863114
+44,C0035,2026-05-22,reproducción,cerrado,ES LA TERCERA VEZ QUE ESCRIBO Y NADIE RESUELVE: LA CALIDAD DEL AUDIO BAJÓ MUCHO DESDE LA ÚLTIMA ACTUALIZACIÓN. NECESITO UNA SOLUCIÓN YA.,negative,0.83848
+45,C0036,2026-02-21,cuenta,cerrado,"Ya no sé qué más hacer, no puedo cambiar el correo registrado. Estoy pensando en pasarme a otra plataforma.",negative,0.72781
+46,C0036,2026-05-20,otro,cerrado,"Cordial saludo, me sale publicidad aunque tengo un plan pago. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.565732
+47,C0036,2026-03-24,reproducción,cerrado,"hola, me encanta la aplicacion. tuve un inconveniente: las descargas no funcionan sin conexion. gracias, quedo resuelto en minutos.",neutral,0.435009
+49,C0039,2026-01-27,otro,cerrado,"Inaceptable, el modo carro no se conecta por bluetooth!! Así no vale la pena seguir pagando!!",negative,0.950792
+50,C0039,2026-04-26,facturación,abierto,"Cordial saludo, me cobraron dos veces la mensualidad de este mes. Gracias.",neutral,0.478404
+51,C0039,2026-06-26,cuenta,cerrado,"Otra vez lo mismo, el plan familiar no me deja agregar a otra persona. Así no vale la pena seguir pagando.",negative,0.913631
+52,C0040,2026-03-26,otro,cerrado,"Inaceptable, la aplicación consume mucha batería. Necesito una solución ya.",negative,0.897369
+53,C0040,2026-01-12,cuenta,abierto,"Buenas, no me llega el correo para cambiar la contraseña. Gracias.",negative,0.671122
+54,C0040,2026-03-09,reproducción,cerrado,"Ya no sé qué más hacer, se me borraron las listas que tenía guardadas. Estoy pensando en pasarme a otra plataforma.",negative,0.779342
+55,C0041,2026-01-14,facturación,abierto,"Buenas, el cobro en mi tarjeta no coincide con el valor del plan. ¿Es un problema general o solo de mi cuenta?",negative,0.511608
+56,C0042,2026-03-01,facturación,cerrado,"INACEPTABLE, EL COBRO EN MI TARJETA NO COINCIDE CON EL VALOR DEL PLAN. NECESITO UNA SOLUCIÓN YA.",negative,0.90943
+57,C0042,2026-05-01,reproducción,abierto,Llevo días con el mismo problema: la aplicación se cierra sola cuando abro una lista. Nadie me da respuesta.,negative,0.829678
+58,C0042,2026-03-25,cuenta,cerrado,"Ya no sé qué más hacer, el plan familiar no me deja agregar a otra persona. Nadie me da respuesta.",negative,0.870618
+59,C0043,2026-03-13,facturación,cerrado,Llevo días con el mismo problema: no me ha llegado la factura de este mes. Espero que esta vez sí respondan.,negative,0.733052
+60,C0043,2026-03-31,cuenta,cerrado,"Cordial saludo, no puedo cambiar el correo registrado. Gracias.",neutral,0.493333
+61,C0044,2026-02-16,otro,cerrado,"Cordial saludo, me llegan demasiadas notificaciones. Quedo atento a la respuesta.",positive,0.652807
+62,C0045,2026-04-03,otro,abierto,"Buen día, no encuentro varios artistas que antes estaban en el catálogo. ¿Qué debo hacer?",negative,0.553132
+63,C0047,2026-04-07,otro,cerrado,Gracias por responder tan rápido. Les escribo porque las recomendaciones no tienen nada que ver con lo que escucho. Mil gracias por la atención.,positive,0.688277
+64,C0050,2026-02-09,otro,abierto,De verdad estoy cansado de esto: la aplicación consume mucha batería. Si no lo arreglan cancelo la suscripción.,negative,0.899359
+65,C0051,2026-01-24,cuenta,cerrado,Excelente atención la de ustedes. Les escribo porque no encuentro cómo actualizar el medio de pago. Mil gracias por la atención.,positive,0.64623
+66,C0053,2026-06-10,reproducción,cerrado,"Hola, una consulta: las canciones se quedan cargando y no reproducen. Quedo atento a la respuesta.",neutral,0.687262
+67,C0053,2026-04-16,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: el plan familiar no me deja agregar a otra persona. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",neutral,0.492684
+68,C0054,2026-04-25,reproducción,abierto,"Buenas tardes, se me borraron las listas que tenía guardadas. Agradezco la información.",negative,0.665849
+69,C0054,2026-05-03,facturación,cerrado,"Excelente atención la de ustedes. Tuve un inconveniente: me siguen cobrando un plan que ya cambié. Gracias, quedó resuelto en minutos.",neutral,0.550862
+70,C0055,2026-06-17,reproducción,cerrado,"Buenas tardes, se me borraron las listas que tenía guardadas. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.905106
+71,C0057,2026-06-23,otro,cerrado,"Hola, una consulta: el modo carro no se conecta por bluetooth. ¿Me pueden indicar cómo resolverlo?",neutral,0.529423
+72,C0057,2026-01-18,reproducción,cerrado,"inaceptable, las descargas no funcionan sin conexion. nadie me da respuesta.",negative,0.919237
+73,C0057,2026-03-20,otro,cerrado,"que decepcion, me llegan demasiadas notificaciones. asi no vale la pena seguir pagando.",negative,0.946932
+74,C0058,2026-06-13,cuenta,cerrado,De verdad estoy cansado de esto: el plan familiar no me deja agregar a otra persona. Pago todos los meses para esto.,negative,0.896463
+75,C0060,2026-05-22,reproducción,cerrado,llevo dias con el mismo problema: las canciones se quedan cargando y no reproducen. pago todos los meses para esto.,negative,0.827061
+76,C0061,2026-06-06,reproducción,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Tuve un inconveniente: la aplicación se cierra sola cuando abro una lista. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.475127
+77,C0063,2026-06-15,cuenta,cerrado,"PÉSIMO SERVICIO, NO PUEDO CAMBIAR EL CORREO REGISTRADO. ASÍ NO VALE LA PENA SEGUIR PAGANDO.",negative,0.928867
+78,C0063,2026-05-06,reproducción,cerrado,"Excelente atención la de ustedes. Les escribo porque las descargas no funcionan sin conexión. Muy amables, todo funcionó perfecto.",positive,0.795664
+79,C0064,2026-04-18,otro,cerrado,"Buenas, el modo carro no se conecta por bluetooth. Agradezco la información.",neutral,0.577235
+80,C0064,2026-04-27,facturación,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque no me aplicaron el descuento que me ofrecieron. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.860631
+81,C0065,2026-01-13,cuenta,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque aparece un dispositivo que no es mío en la cuenta. Gracias, quedó resuelto en minutos.",positive,0.629198
+82,C0065,2026-03-16,otro,cerrado,"Hola, una consulta: el modo carro no se conecta por bluetooth. Agradezco la información.",neutral,0.609564
+83,C0068,2026-02-17,otro,cerrado,"INACEPTABLE, ME SALE PUBLICIDAD AUNQUE TENGO UN PLAN PAGO. QUIERO QUE ME DEVUELVAN EL DINERO.",negative,0.897036
+84,C0068,2026-02-14,cuenta,cerrado,es la tercera vez que escribo y nadie resuelve: el plan familiar no me deja agregar a otra persona. si no lo arreglan cancelo la suscripcion.,negative,0.848425
+85,C0069,2026-01-21,otro,cerrado,"Buenas, no me aparece la letra de las canciones. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.883711
+86,C0070,2026-04-13,facturación,cerrado,"Hola, me encanta la aplicación. Les escribo porque me llegó un cargo que no reconozco. Ya quedó solucionado, muchas gracias.",positive,0.746638
+87,C0070,2026-03-30,facturación,cerrado,"Hola, no me ha llegado la factura de este mes. ¿Qué debo hacer?",negative,0.581837
+88,C0070,2026-01-20,cuenta,cerrado,"Hola, me encanta la aplicación. Tuve un inconveniente: no me llega el correo para cambiar la contraseña. Sigan así, muy buen servicio.",negative,0.45694
+89,C0072,2026-03-04,facturación,abierto,"Buenas tardes, no me ha llegado la factura de este mes. ¿Qué debo hacer?",negative,0.617018
+90,C0073,2026-05-30,otro,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque la aplicación consume mucha batería. Muy amables, todo funcionó perfecto.",positive,0.684142
+91,C0074,2026-05-08,reproducción,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque la calidad del audio bajó mucho desde la última actualización. Sigan así, muy buen servicio.",positive,0.83239
+92,C0075,2026-03-07,reproducción,cerrado,"Buenas tardes, las canciones se quedan cargando y no reproducen. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.885786
+93,C0077,2026-06-12,cuenta,cerrado,"Hola, una consulta: aparece un dispositivo que no es mío en la cuenta. Quedo atento a la respuesta.",neutral,0.782273
+94,C0081,2026-02-21,facturación,cerrado,"Buen día, el cobro en mi tarjeta no coincide con el valor del plan. ¿Qué debo hacer?",negative,0.525056
+95,C0081,2026-03-02,cuenta,cerrado,"Hola, no puedo cambiar el correo registrado. Agradezco la información.",neutral,0.537978
+96,C0083,2026-06-25,cuenta,abierto,"Hola, no puedo iniciar sesión desde el celular nuevo. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.883183
+97,C0085,2026-01-29,cuenta,cerrado,"Hola, una consulta: no puedo iniciar sesión desde el celular nuevo. Quedo atento a la respuesta.",neutral,0.674054
+98,C0085,2026-02-21,otro,cerrado,"hola, una consulta: la aplicacion consume mucha bateria. que debo hacer?",neutral,0.513699
+99,C0087,2026-01-15,otro,cerrado,"Buenas, me sale publicidad aunque tengo un plan pago. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.882955
+100,C0089,2026-05-05,facturación,cerrado,"Qué decepción, el cobro en mi tarjeta no coincide con el valor del plan. Si no lo arreglan cancelo la suscripción.",negative,0.92773
+101,C0090,2026-05-22,reproducción,cerrado,"Pésimo servicio, la música se corta a mitad de las canciones!! Necesito una solución ya!!",negative,0.918665
+102,C0091,2026-03-21,otro,cerrado,"YA NO SÉ QUÉ MÁS HACER, NO ME APARECE LA LETRA DE LAS CANCIONES. NECESITO UNA SOLUCIÓN YA.",negative,0.833434
+103,C0091,2026-01-19,otro,cerrado,"Cordial saludo, me llegan demasiadas notificaciones. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.539795
+104,C0091,2026-01-04,cuenta,cerrado,"QUÉ DECEPCIÓN, EL PLAN FAMILIAR NO ME DEJA AGREGAR A OTRA PERSONA. ESPERO QUE ESTA VEZ SÍ RESPONDAN.",negative,0.940877
+105,C0091,2026-03-19,reproducción,cerrado,Es la tercera vez que escribo y nadie resuelve: la aplicación se cierra sola cuando abro una lista. Pago todos los meses para esto.,negative,0.725148
+106,C0091,2026-05-29,otro,cerrado,De verdad estoy cansado de esto: las recomendaciones no tienen nada que ver con lo que escucho. Así no vale la pena seguir pagando.,negative,0.90625
+107,C0091,2026-01-04,facturación,cerrado,"estoy muy molesto, el pago aparece rechazado aunque la tarjeta tiene cupo. muy mal.",negative,0.942561
+108,C0091,2026-05-12,otro,cerrado,"Hola, una consulta: no me aparece la letra de las canciones. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.876853
+109,C0093,2026-01-05,cuenta,cerrado,"Hola, no puedo cambiar el correo registrado. ¿Qué debo hacer?",negative,0.557839
+110,C0094,2026-02-20,cuenta,cerrado,"Buenas tardes, no puedo iniciar sesión desde el celular nuevo. La atención fue amable, pero el problema sigue igual.",negative,0.669838
+111,C0094,2026-01-26,otro,abierto,"OTRA VEZ LO MISMO, LA APLICACIÓN CONSUME MUCHA BATERÍA. PAGO TODOS LOS MESES PARA ESTO.",negative,0.855105
+112,C0095,2026-01-18,otro,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque me llegan demasiadas notificaciones. Muy amables, todo funcionó perfecto.",positive,0.883472
+113,C0096,2026-06-17,facturación,cerrado,"Inaceptable, no me aplicaron el descuento que me ofrecieron. Muy mal.",negative,0.961352
+114,C0096,2026-06-19,cuenta,cerrado,"Buen día, no encuentro cómo actualizar el medio de pago. ¿Qué debo hacer?",negative,0.597313
+115,C0097,2026-01-03,cuenta,cerrado,"Inaceptable, no puedo iniciar sesión desde el celular nuevo. Así no vale la pena seguir pagando.",negative,0.952124
+116,C0097,2026-01-22,otro,cerrado,"Qué decepción, no me aparece la letra de las canciones. Nadie me da respuesta.",negative,0.939907
+117,C0100,2026-06-14,facturación,cerrado,"Pésimo servicio, me siguen cobrando un plan que ya cambié. Pago todos los meses para esto.",negative,0.941078
+118,C0101,2026-04-01,cuenta,cerrado,"Gracias por responder tan rápido. Tuve un inconveniente: el plan familiar no me deja agregar a otra persona. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",neutral,0.456833
+119,C0101,2026-02-24,reproducción,abierto,"Cordial saludo, la música se corta a mitad de las canciones. Quedo atento a la respuesta.",neutral,0.751133
+120,C0105,2026-06-25,otro,cerrado,"buenas, las recomendaciones no tienen nada que ver con lo que escucho. gracias.",neutral,0.687564
+121,C0108,2026-02-11,facturación,cerrado,de verdad estoy cansado de esto: me llego un cargo que no reconozco. quiero que me devuelvan el dinero.,negative,0.920166
+122,C0108,2026-05-14,otro,cerrado,"Hola, una consulta: no me aparece la letra de las canciones. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.876853
+123,C0108,2026-02-09,otro,cerrado,De verdad estoy cansado de esto: las recomendaciones no tienen nada que ver con lo que escucho!! Quiero que me devuelvan el dinero!!,negative,0.878905
+124,C0109,2026-04-28,cuenta,cerrado,"hola, una consulta: el plan familiar no me deja agregar a otra persona. agradezco la informacion.",neutral,0.604223
+125,C0109,2026-03-23,reproducción,cerrado,"Hola, la música se corta a mitad de las canciones. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.889833
+126,C0110,2026-05-30,cuenta,cerrado,"Buenas, no puedo cambiar el correo registrado. La atención fue amable, pero el problema sigue igual.",negative,0.635439
+127,C0113,2026-02-07,otro,abierto,"Excelente atención la de ustedes. Les escribo porque no me aparece la letra de las canciones. Muy amables, todo funcionó perfecto.",positive,0.825915
+128,C0113,2026-03-03,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: no me aplicaron el descuento que me ofrecieron. Estoy pensando en pasarme a otra plataforma.,negative,0.822803
+129,C0113,2026-06-05,reproducción,cerrado,Es la tercera vez que escribo y nadie resuelve: las descargas no funcionan sin conexión. Pago todos los meses para esto.,negative,0.82979
+130,C0113,2026-01-20,reproducción,cerrado,ES LA TERCERA VEZ QUE ESCRIBO Y NADIE RESUELVE: SE ME BORRARON LAS LISTAS QUE TENÍA GUARDADAS. SI NO LO ARREGLAN CANCELO LA SUSCRIPCIÓN.,negative,0.90423
+131,C0114,2026-05-23,otro,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: el modo carro no se conecta por bluetooth. Mil gracias por la atención.",negative,0.561092
+132,C0114,2026-06-03,otro,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: me llegan demasiadas notificaciones. Gracias, quedó resuelto en minutos.",neutral,0.376315
+133,C0115,2026-06-09,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque el plan familiar no me deja agregar a otra persona. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",neutral,0.469342
+134,C0116,2026-01-28,otro,cerrado,"Buenas tardes, las recomendaciones no tienen nada que ver con lo que escucho. ¿Es un problema general o solo de mi cuenta?",neutral,0.704025
+135,C0116,2026-06-04,cuenta,cerrado,"gracias por responder tan rapido. les escribo porque no puedo iniciar sesion desde el celular nuevo. muy amables, todo funciono perfecto.",positive,0.69618
+136,C0116,2026-06-07,reproducción,cerrado,"Gracias por responder tan rápido. Les escribo porque la aplicación se cierra sola cuando abro una lista. Ya quedó solucionado, muchas gracias.",positive,0.599976
+137,C0117,2026-04-20,cuenta,cerrado,"Pésimo servicio, no me llega el correo para cambiar la contraseña. Espero que esta vez sí respondan.",negative,0.928212
+138,C0118,2026-05-08,cuenta,cerrado,"Gracias por responder tan rápido. Les escribo porque no puedo iniciar sesión desde el celular nuevo. Muy amables, todo funcionó perfecto.",positive,0.7722
+139,C0118,2026-06-29,cuenta,cerrado,"Hola, no encuentro cómo actualizar el medio de pago. ¿Es un problema general o solo de mi cuenta?",negative,0.681287
+140,C0119,2026-04-04,cuenta,cerrado,"Gracias por responder tan rápido. Les escribo porque aparece un dispositivo que no es mío en la cuenta. Sigan así, muy buen servicio.",positive,0.771221
+141,C0120,2026-02-15,cuenta,abierto,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque me pide verificar la cuenta cada vez que entro. Sigan así, muy buen servicio.",positive,0.768436
+142,C0120,2026-06-09,facturación,cerrado,"hola, gracias por la ayuda de la vez pasada. tuve un inconveniente: me siguen cobrando un plan que ya cambie. sigan asi, muy buen servicio.",neutral,0.472308
+143,C0121,2026-06-10,facturación,cerrado,"Buen día, el pago aparece rechazado aunque la tarjeta tiene cupo. Agradezco la información.",neutral,0.652344
+144,C0121,2026-03-21,cuenta,abierto,"Cordial saludo, no encuentro cómo actualizar el medio de pago. Gracias.",negative,0.584464
+145,C0122,2026-04-16,facturación,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: me siguen cobrando un plan que ya cambié. Sigan así, muy buen servicio.",neutral,0.43087
+146,C0123,2026-04-01,reproducción,cerrado,"Buen día, la calidad del audio bajó mucho desde la última actualización. La atención fue amable, pero el problema sigue igual.",neutral,0.42816
+147,C0126,2026-06-24,facturación,cerrado,De verdad estoy cansado de esto: no me ha llegado la factura de este mes!! Así no vale la pena seguir pagando!!,negative,0.942438
+148,C0126,2026-01-04,reproducción,abierto,de verdad estoy cansado de esto: se me borraron las listas que tenia guardadas. asi no vale la pena seguir pagando.,negative,0.931547
+149,C0126,2026-04-20,otro,cerrado,"Hola, no me aparece la letra de las canciones. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.750315
+150,C0126,2026-03-18,facturación,cerrado,"Estoy muy molesto, me llegó un cargo que no reconozco!! Estoy pensando en pasarme a otra plataforma!!",negative,0.910312
+151,C0128,2026-02-09,otro,abierto,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: la aplicación consume mucha batería. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",neutral,0.5361
+152,C0129,2026-04-02,reproducción,abierto,"Hola, no me deja reproducir en el televisor. Agradezco la información.",negative,0.718401
+153,C0131,2026-01-21,facturación,abierto,"Otra vez lo mismo, no me ha llegado la factura de este mes. Nadie me da respuesta.",negative,0.844852
+154,C0134,2026-05-02,otro,cerrado,"Cordial saludo, el modo carro no se conecta por bluetooth. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.711752
+155,C0135,2026-03-11,cuenta,cerrado,De verdad estoy cansado de esto: no puedo cambiar el correo registrado!! Quiero que me devuelvan el dinero!!,negative,0.882433
+156,C0135,2026-02-23,cuenta,cerrado,"Ya no sé qué más hacer, el plan familiar no me deja agregar a otra persona. Espero que esta vez sí respondan.",negative,0.738185
+157,C0135,2026-03-29,otro,abierto,"Hola, me encanta la aplicación. Les escribo porque el modo carro no se conecta por bluetooth. Sigan así, muy buen servicio.",positive,0.781978
+158,C0135,2026-06-01,cuenta,cerrado,"Otra vez lo mismo, no puedo iniciar sesión desde el celular nuevo. Necesito una solución ya.",negative,0.829058
+159,C0136,2026-01-02,reproducción,cerrado,"Otra vez lo mismo, las descargas no funcionan sin conexión. Si no lo arreglan cancelo la suscripción.",negative,0.815404
+160,C0136,2026-06-18,cuenta,cerrado,"Buenas tardes, aparece un dispositivo que no es mío en la cuenta. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.827644
+161,C0136,2026-04-13,cuenta,abierto,"Pésimo servicio, el plan familiar no me deja agregar a otra persona. Muy mal.",negative,0.950838
+162,C0137,2026-03-27,facturación,abierto,"Buen día, primero que todo muy buen servicio. Les escribo porque no me ha llegado la factura de este mes. Mil gracias por la atención.",positive,0.533691
+163,C0137,2026-06-14,reproducción,cerrado,"Excelente atención la de ustedes. Les escribo porque la música se corta a mitad de las canciones. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.776273
+164,C0139,2026-05-01,otro,cerrado,"Excelente atención la de ustedes. Les escribo porque la aplicación consume mucha batería. Ya quedó solucionado, muchas gracias.",positive,0.690252
+165,C0140,2026-02-25,facturación,abierto,"Buenas, me cobraron dos veces la mensualidad de este mes. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.875218
+166,C0141,2026-03-03,cuenta,cerrado,"Buen día, no puedo cambiar el correo registrado. ¿Qué debo hacer?",negative,0.57365
+167,C0142,2026-02-01,otro,cerrado,"cordial saludo, no encuentro varios artistas que antes estaban en el catalogo. la atencion fue amable, pero el problema sigue igual.",negative,0.663254
+168,C0144,2026-02-20,otro,cerrado,llevo dias con el mismo problema: la aplicacion consume mucha bateria. si no lo arreglan cancelo la suscripcion.,negative,0.773474
+169,C0145,2026-01-15,reproducción,cerrado,"Otra vez lo mismo, las canciones se quedan cargando y no reproducen. Necesito una solución ya.",negative,0.84392
+170,C0146,2026-05-06,cuenta,cerrado,"Hola, me pide verificar la cuenta cada vez que entro. ¿Es un problema general o solo de mi cuenta?",neutral,0.515357
+171,C0147,2026-01-19,otro,cerrado,"Cordial saludo, no me aparece la letra de las canciones. ¿Es un problema general o solo de mi cuenta?",negative,0.716425
+172,C0150,2026-06-21,reproducción,cerrado,"Gracias por responder tan rápido. Les escribo porque la calidad del audio bajó mucho desde la última actualización. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.852703
+173,C0152,2026-03-05,cuenta,cerrado,"Buen día, me pide verificar la cuenta cada vez que entro. ¿Es un problema general o solo de mi cuenta?",neutral,0.579216
+174,C0154,2026-06-07,otro,abierto,Llevo días con el mismo problema: me sale publicidad aunque tengo un plan pago. Necesito una solución ya.,negative,0.75632
+175,C0155,2026-05-26,reproducción,cerrado,"Buen día, las canciones se quedan cargando y no reproducen. ¿Qué debo hacer?",negative,0.749964
+176,C0160,2026-03-08,facturación,cerrado,Llevo días con el mismo problema: no me ha llegado la factura de este mes. Estoy pensando en pasarme a otra plataforma.,negative,0.684472
+177,C0160,2026-04-10,otro,cerrado,"otra vez lo mismo, no me aparece la letra de las canciones. estoy pensando en pasarme a otra plataforma.",negative,0.759532
+178,C0160,2026-02-19,cuenta,abierto,"YA NO SÉ QUÉ MÁS HACER, ME PIDE VERIFICAR LA CUENTA CADA VEZ QUE ENTRO. NADIE ME DA RESPUESTA.",negative,0.872088
+179,C0160,2026-06-05,reproducción,cerrado,"Hola, una consulta: la calidad del audio bajó mucho desde la última actualización. Agradezco la información.",neutral,0.633356
+180,C0161,2026-01-16,cuenta,cerrado,"Hola, no encuentro cómo actualizar el medio de pago. Agradezco la información.",negative,0.629547
+181,C0161,2026-01-21,otro,cerrado,"Cordial saludo, me llegan demasiadas notificaciones. ¿Qué debo hacer?",negative,0.512041
+182,C0161,2026-01-02,cuenta,cerrado,"Hola, me encanta la aplicación. Tuve un inconveniente: no me llega el correo para cambiar la contraseña. Mil gracias por la atención.",negative,0.561472
+183,C0162,2026-05-25,reproducción,abierto,Llevo días con el mismo problema: la música se corta a mitad de las canciones!! Nadie me da respuesta!!,negative,0.856157
+184,C0163,2026-06-12,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: me siguen cobrando un plan que ya cambié!! Espero que esta vez sí respondan!!,negative,0.767738
+185,C0163,2026-04-05,cuenta,abierto,"Buenas, me pide verificar la cuenta cada vez que entro. Agradezco la información.",neutral,0.62572
+186,C0164,2026-02-19,facturación,cerrado,De verdad estoy cansado de esto: no me ha llegado la factura de este mes. Estoy pensando en pasarme a otra plataforma.,negative,0.868515
+187,C0165,2026-04-29,facturación,cerrado,De verdad estoy cansado de esto: el pago aparece rechazado aunque la tarjeta tiene cupo!! Estoy pensando en pasarme a otra plataforma!!,negative,0.893805
+188,C0165,2026-05-29,cuenta,cerrado,"Otra vez lo mismo, no puedo iniciar sesión desde el celular nuevo!! Muy mal!!",negative,0.945735
+189,C0165,2026-05-25,cuenta,abierto,"Buenas tardes, no puedo iniciar sesión desde el celular nuevo. ¿Me pueden indicar cómo resolverlo?",neutral,0.482714
+190,C0167,2026-01-31,facturación,cerrado,"Ya no sé qué más hacer, me siguen cobrando un plan que ya cambié!! Si no lo arreglan cancelo la suscripción!!",negative,0.851804
+191,C0168,2026-01-08,reproducción,cerrado,Llevo días con el mismo problema: la calidad del audio bajó mucho desde la última actualización. Nadie me da respuesta.,negative,0.764383
+192,C0169,2026-05-19,otro,cerrado,"Hola, una consulta: la aplicación consume mucha batería. ¿Es un problema general o solo de mi cuenta?",negative,0.55768
+193,C0169,2026-03-10,cuenta,cerrado,"Pésimo servicio, me pide verificar la cuenta cada vez que entro!! Pago todos los meses para esto!!",negative,0.937446
+194,C0170,2026-04-28,otro,cerrado,Es la tercera vez que escribo y nadie resuelve: el modo carro no se conecta por bluetooth!! Muy mal!!,negative,0.944859
+195,C0173,2026-05-31,cuenta,cerrado,De verdad estoy cansado de esto: no puedo iniciar sesión desde el celular nuevo. Nadie me da respuesta.,negative,0.909536
+196,C0173,2026-01-08,otro,cerrado,"Hola, me llegan demasiadas notificaciones. ¿Qué debo hacer?",negative,0.555961
+197,C0175,2026-02-19,facturación,abierto,"Buen día, no me ha llegado la factura de este mes. ¿Qué debo hacer?",negative,0.647925
+198,C0178,2026-02-13,reproducción,abierto,"Buenas tardes, la calidad del audio bajó mucho desde la última actualización. Quedo atento a la respuesta.",positive,0.580492
+199,C0178,2026-04-20,otro,cerrado,"Gracias por responder tan rápido. Tuve un inconveniente: no encuentro varios artistas que antes estaban en el catálogo. Sigan así, muy buen servicio.",negative,0.556208
+200,C0182,2026-03-24,reproducción,cerrado,"cordial saludo, la aplicacion se cierra sola cuando abro una lista. gracias.",neutral,0.733319
+201,C0184,2026-03-21,otro,cerrado,"Excelente atención la de ustedes. Les escribo porque no me aparece la letra de las canciones. Sigan así, muy buen servicio.",positive,0.739847
+202,C0186,2026-05-01,facturación,cerrado,"Buen día, me cobraron dos veces la mensualidad de este mes. Agradezco la información.",neutral,0.542711
+203,C0187,2026-05-04,facturación,cerrado,Llevo días con el mismo problema: el pago aparece rechazado aunque la tarjeta tiene cupo. Nadie me da respuesta.,negative,0.752725
+204,C0187,2026-06-08,otro,cerrado,De verdad estoy cansado de esto: el modo carro no se conecta por bluetooth. Quiero que me devuelvan el dinero.,negative,0.896036
+205,C0187,2026-01-21,otro,cerrado,"Estoy muy molesto, no me aparece la letra de las canciones. Nadie me da respuesta.",negative,0.887734
+206,C0191,2026-06-20,cuenta,cerrado,"buenas, no puedo cambiar el correo registrado. agradezco la respuesta rapida, aunque no me solucionaron nada.",negative,0.501994
+207,C0191,2026-01-03,reproducción,cerrado,"Cordial saludo, la música se corta a mitad de las canciones. Gracias.",positive,0.652879
+208,C0192,2026-04-18,reproducción,cerrado,"Pésimo servicio, la música se corta a mitad de las canciones. Espero que esta vez sí respondan.",negative,0.939414
+209,C0192,2026-01-06,facturación,cerrado,"Cordial saludo, el pago aparece rechazado aunque la tarjeta tiene cupo. Agradezco la información.",neutral,0.637868
+210,C0195,2026-06-29,reproducción,cerrado,"Buen día, las canciones se quedan cargando y no reproducen. La atención fue amable, pero el problema sigue igual.",negative,0.782565
+211,C0201,2026-03-27,cuenta,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Tuve un inconveniente: me pide verificar la cuenta cada vez que entro. Muy amables, todo funcionó perfecto.",positive,0.765435
+212,C0201,2026-04-27,cuenta,cerrado,"Hola, una consulta: no me llega el correo para cambiar la contraseña. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.871378
+213,C0201,2026-06-09,reproducción,cerrado,"Inaceptable, la aplicación se cierra sola cuando abro una lista. Si no lo arreglan cancelo la suscripción.",negative,0.911579
+214,C0204,2026-06-23,facturación,cerrado,"Cordial saludo, me llegó un cargo que no reconozco. Agradezco la información.",positive,0.506672
+215,C0206,2026-01-16,otro,cerrado,"Hola, el modo carro no se conecta por bluetooth. Gracias.",neutral,0.555141
+216,C0207,2026-03-30,cuenta,cerrado,"Gracias por responder tan rápido. Les escribo porque no me llega el correo para cambiar la contraseña. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.513737
+217,C0208,2026-03-03,otro,cerrado,"Buenas tardes, no me aparece la letra de las canciones. Agradezco la información.",negative,0.63922
+218,C0210,2026-06-10,otro,abierto,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: me llegan demasiadas notificaciones. Sigan así, muy buen servicio.",neutral,0.404227
+219,C0211,2026-05-02,otro,cerrado,"Hola, una consulta: no encuentro varios artistas que antes estaban en el catálogo. ¿Es un problema general o solo de mi cuenta?",negative,0.580301
+220,C0212,2026-05-28,reproducción,cerrado,"Pésimo servicio, las descargas no funcionan sin conexión!! Así no vale la pena seguir pagando!!",negative,0.955326
+221,C0212,2026-05-18,reproducción,cerrado,"Excelente atención la de ustedes. Les escribo porque la aplicación se cierra sola cuando abro una lista. Ya quedó solucionado, muchas gracias.",positive,0.705088
+222,C0213,2026-01-17,reproducción,cerrado,DE VERDAD ESTOY CANSADO DE ESTO: LAS CANCIONES SE QUEDAN CARGANDO Y NO REPRODUCEN. QUIERO QUE ME DEVUELVAN EL DINERO.,negative,0.928344
+223,C0214,2026-04-26,facturación,abierto,"Excelente atención la de ustedes. Les escribo porque no me ha llegado la factura de este mes. Gracias, quedó resuelto en minutos.",positive,0.634247
+224,C0215,2026-06-16,otro,cerrado,"pesimo servicio, el modo carro no se conecta por bluetooth. muy mal.",negative,0.95125
+225,C0217,2026-05-12,cuenta,cerrado,"Pésimo servicio, no encuentro cómo actualizar el medio de pago. Así no vale la pena seguir pagando.",negative,0.948907
+226,C0220,2026-03-19,otro,cerrado,"Buen día, la aplicación consume mucha batería. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.869963
+227,C0221,2026-01-06,otro,abierto,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque no me aparece la letra de las canciones. Muy amables, todo funcionó perfecto.",positive,0.885517
+228,C0223,2026-04-08,otro,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque no encuentro varios artistas que antes estaban en el catálogo. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.855657
+229,C0224,2026-01-07,facturación,abierto,Es la tercera vez que escribo y nadie resuelve: el pago aparece rechazado aunque la tarjeta tiene cupo. Si no lo arreglan cancelo la suscripción.,negative,0.81617
+230,C0225,2026-06-19,facturación,cerrado,"QUÉ DECEPCIÓN, NO ME APLICARON EL DESCUENTO QUE ME OFRECIERON. SI NO LO ARREGLAN CANCELO LA SUSCRIPCIÓN.",negative,0.941441
+231,C0225,2026-03-19,otro,abierto,"hola, me encanta la aplicacion. les escribo porque la aplicacion consume mucha bateria. ya quedo solucionado, muchas gracias.",positive,0.750905
+232,C0227,2026-02-28,cuenta,cerrado,Llevo días con el mismo problema: no puedo iniciar sesión desde el celular nuevo. Necesito una solución ya.,negative,0.781702
+233,C0228,2026-02-09,cuenta,cerrado,"Hola, no puedo cambiar el correo registrado. Quedo atento a la respuesta.",neutral,0.724679
+234,C0229,2026-03-01,otro,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: la aplicación consume mucha batería. Gracias, quedó resuelto en minutos.",neutral,0.473363
+235,C0229,2026-05-12,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque no puedo cambiar el correo registrado. Mil gracias por la atención.",neutral,0.623533
+236,C0231,2026-04-24,otro,cerrado,"PÉSIMO SERVICIO, ME SALE PUBLICIDAD AUNQUE TENGO UN PLAN PAGO. PAGO TODOS LOS MESES PARA ESTO.",negative,0.554177
+237,C0232,2026-02-13,reproducción,cerrado,"Buenas tardes, la música se corta a mitad de las canciones. Agradezco la información.",neutral,0.715863
+238,C0233,2026-04-27,cuenta,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: me pide verificar la cuenta cada vez que entro. Gracias, quedó resuelto en minutos.",neutral,0.498933
+239,C0234,2026-04-29,facturación,cerrado,DE VERDAD ESTOY CANSADO DE ESTO: ME LLEGÓ UN CARGO QUE NO RECONOZCO. SI NO LO ARREGLAN CANCELO LA SUSCRIPCIÓN.,negative,0.927225
+240,C0234,2026-03-17,otro,cerrado,"Buenas tardes, no me aparece la letra de las canciones. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.886941
+241,C0239,2026-01-21,facturación,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque no me ha llegado la factura de este mes. Ya quedó solucionado, muchas gracias.",positive,0.697653
+242,C0239,2026-01-13,cuenta,cerrado,"Qué decepción, me pide verificar la cuenta cada vez que entro. Necesito una solución ya.",negative,0.936288
+243,C0239,2026-05-20,reproducción,cerrado,"Buenas, la aplicación se cierra sola cuando abro una lista. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.630722
+244,C0241,2026-05-26,otro,cerrado,"Hola, el modo carro no se conecta por bluetooth. ¿Me pueden indicar cómo resolverlo?",neutral,0.492117
+245,C0242,2026-01-11,cuenta,cerrado,"Hola, no puedo cambiar el correo registrado. ¿Qué debo hacer?",negative,0.557839
+246,C0243,2026-01-02,facturación,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque me cobraron dos veces la mensualidad de este mes. Muy amables, todo funcionó perfecto.",positive,0.808049
+247,C0247,2026-03-16,cuenta,abierto,"Pésimo servicio, no encuentro cómo actualizar el medio de pago. Así no vale la pena seguir pagando.",negative,0.948907
+248,C0247,2026-04-17,facturación,cerrado,"Inaceptable, el pago aparece rechazado aunque la tarjeta tiene cupo. Pago todos los meses para esto.",negative,0.902989
+249,C0247,2026-06-18,reproducción,cerrado,"OTRA VEZ LO MISMO, LAS CANCIONES SE QUEDAN CARGANDO Y NO REPRODUCEN. PAGO TODOS LOS MESES PARA ESTO.",negative,0.857855
+250,C0248,2026-01-21,cuenta,cerrado,"Buen día, me pide verificar la cuenta cada vez que entro. Quedo atento a la respuesta.",neutral,0.71462
+251,C0251,2026-02-06,cuenta,cerrado,"otra vez lo mismo, aparece un dispositivo que no es mio en la cuenta. estoy pensando en pasarme a otra plataforma.",negative,0.649839
+252,C0252,2026-04-08,reproducción,cerrado,Es la tercera vez que escribo y nadie resuelve: no me deja reproducir en el televisor. Quiero que me devuelvan el dinero.,negative,0.89122
+253,C0252,2026-02-04,facturación,cerrado,"ya no se que mas hacer, me siguen cobrando un plan que ya cambie. pago todos los meses para esto.",negative,0.722694
+254,C0252,2026-03-02,facturación,cerrado,"Buenas tardes, el pago aparece rechazado aunque la tarjeta tiene cupo. Agradezco la información.",neutral,0.65492
+255,C0255,2026-05-13,otro,abierto,"Hola, me encanta la aplicación. Tuve un inconveniente: me sale publicidad aunque tengo un plan pago. Ya quedó solucionado, muchas gracias.",neutral,0.4427
+256,C0258,2026-01-28,facturación,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque no me ha llegado la factura de este mes. Muy amables, todo funcionó perfecto.",positive,0.807645
+257,C0261,2026-06-22,cuenta,abierto,"Inaceptable, aparece un dispositivo que no es mío en la cuenta!! Estoy pensando en pasarme a otra plataforma!!",negative,0.83917
+258,C0261,2026-05-07,cuenta,cerrado,"Buen día, aparece un dispositivo que no es mío en la cuenta. Agradezco la información.",neutral,0.671267
+259,C0262,2026-03-05,cuenta,cerrado,"ESTOY MUY MOLESTO, NO PUEDO INICIAR SESIÓN DESDE EL CELULAR NUEVO. SI NO LO ARREGLAN CANCELO LA SUSCRIPCIÓN.",negative,0.91637
+260,C0262,2026-06-17,cuenta,cerrado,Es la tercera vez que escribo y nadie resuelve: no encuentro cómo actualizar el medio de pago. Espero que esta vez sí respondan.,negative,0.761506
+261,C0263,2026-06-03,facturación,cerrado,"excelente atencion la de ustedes. les escribo porque me siguen cobrando un plan que ya cambie. muy amables, todo funciono perfecto.",positive,0.802549
+262,C0263,2026-06-14,reproducción,cerrado,"Hola, una consulta: la música se corta a mitad de las canciones. ¿Qué debo hacer?",neutral,0.603933
+263,C0264,2026-04-15,cuenta,cerrado,"Buenas, no puedo cambiar el correo registrado. Agradezco la información.",neutral,0.508312
+264,C0265,2026-02-08,cuenta,abierto,"Buenas tardes, el plan familiar no me deja agregar a otra persona. Agradezco la información.",neutral,0.472018
+265,C0267,2026-05-01,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: no puedo iniciar sesión desde el celular nuevo. Gracias, quedó resuelto en minutos.",neutral,0.513611
+266,C0268,2026-05-03,facturación,cerrado,"Ya no sé qué más hacer, el pago aparece rechazado aunque la tarjeta tiene cupo. Así no vale la pena seguir pagando.",negative,0.886982
+267,C0268,2026-06-19,otro,cerrado,"Inaceptable, la aplicación consume mucha batería. Necesito una solución ya.",negative,0.897369
+268,C0270,2026-04-12,cuenta,cerrado,"Buen día, no puedo iniciar sesión desde el celular nuevo. Quedo atento a la respuesta.",neutral,0.537102
+269,C0270,2026-04-25,otro,cerrado,"Buen día, el modo carro no se conecta por bluetooth. ¿Es un problema general o solo de mi cuenta?",negative,0.606005
+270,C0272,2026-04-06,cuenta,cerrado,Es la tercera vez que escribo y nadie resuelve: el plan familiar no me deja agregar a otra persona!! Nadie me da respuesta!!,negative,0.857783
+271,C0272,2026-02-06,facturación,abierto,"Estoy muy molesto, no me aplicaron el descuento que me ofrecieron!! Estoy pensando en pasarme a otra plataforma!!",negative,0.909219
+272,C0273,2026-05-23,facturación,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Tuve un inconveniente: el pago aparece rechazado aunque la tarjeta tiene cupo. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",neutral,0.453062
+273,C0274,2026-06-04,cuenta,cerrado,"Buenas, aparece un dispositivo que no es mío en la cuenta. Gracias.",neutral,0.647305
+274,C0275,2026-06-04,cuenta,cerrado,"Buenas tardes, no me llega el correo para cambiar la contraseña. Agradezco la información.",negative,0.715375
+275,C0276,2026-01-19,facturación,abierto,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: no me ha llegado la factura de este mes. Mil gracias por la atención.",negative,0.505174
+276,C0276,2026-01-03,otro,cerrado,"Hola, me encanta la aplicación. Les escribo porque el modo carro no se conecta por bluetooth. Mil gracias por la atención.",positive,0.580517
+277,C0277,2026-03-25,facturación,abierto,"hola, una consulta: el cobro en mi tarjeta no coincide con el valor del plan. que debo hacer?",neutral,0.538612
+278,C0277,2026-01-08,facturación,cerrado,"Excelente atención la de ustedes. Les escribo porque el cobro en mi tarjeta no coincide con el valor del plan. Muy amables, todo funcionó perfecto.",positive,0.779284
+279,C0278,2026-03-23,cuenta,cerrado,"Buenas tardes, no puedo iniciar sesión desde el celular nuevo. ¿Qué debo hacer?",negative,0.642547
+280,C0278,2026-05-06,otro,cerrado,"Buen día, me llegan demasiadas notificaciones. ¿Me pueden indicar cómo resolverlo?",neutral,0.499327
+281,C0279,2026-06-03,cuenta,cerrado,"Hola, me encanta la aplicación. Les escribo porque aparece un dispositivo que no es mío en la cuenta. Sigan así, muy buen servicio.",positive,0.832615
+282,C0280,2026-03-20,reproducción,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque la música se corta a mitad de las canciones. Gracias, quedó resuelto en minutos.",positive,0.840518
+283,C0280,2026-06-01,facturación,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque el cobro en mi tarjeta no coincide con el valor del plan. Mil gracias por la atención.",positive,0.462333
+284,C0281,2026-03-06,otro,cerrado,"Cordial saludo, el modo carro no se conecta por bluetooth. ¿Me pueden indicar cómo resolverlo?",negative,0.518028
+285,C0281,2026-05-19,facturación,cerrado,"Buenas tardes, me siguen cobrando un plan que ya cambié. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.602663
+286,C0283,2026-02-10,reproducción,cerrado,"Buenas tardes, se me borraron las listas que tenía guardadas. Quedo atento a la respuesta.",negative,0.504996
+287,C0283,2026-05-24,otro,cerrado,"Buenas, me sale publicidad aunque tengo un plan pago. Quedo atento a la respuesta.",neutral,0.803329
+288,C0284,2026-03-11,cuenta,cerrado,"Estoy muy molesto, no puedo cambiar el correo registrado. Estoy pensando en pasarme a otra plataforma.",negative,0.840546
+289,C0284,2026-04-30,cuenta,cerrado,"Ya no sé qué más hacer, no puedo cambiar el correo registrado. Muy mal.",negative,0.931465
+290,C0284,2026-03-29,cuenta,cerrado,"buenas, no encuentro como actualizar el medio de pago. la atencion fue amable, pero el problema sigue igual.",negative,0.686281
+291,C0284,2026-05-30,reproducción,cerrado,"ya no se que mas hacer, las canciones se quedan cargando y no reproducen!! quiero que me devuelvan el dinero!!",negative,0.839966
+292,C0284,2026-01-31,facturación,cerrado,"Ya no sé qué más hacer, me llegó un cargo que no reconozco. Así no vale la pena seguir pagando.",negative,0.924034
+293,C0285,2026-02-11,cuenta,cerrado,"Ya no sé qué más hacer, no puedo cambiar el correo registrado. Nadie me da respuesta.",negative,0.846783
+294,C0285,2026-01-13,cuenta,abierto,"Pésimo servicio, no encuentro cómo actualizar el medio de pago. Quiero que me devuelvan el dinero.",negative,0.91576
+295,C0285,2026-05-20,cuenta,cerrado,"Buen día, no encuentro cómo actualizar el medio de pago. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.704343
+296,C0286,2026-01-15,cuenta,cerrado,"Hola, me pide verificar la cuenta cada vez que entro. Gracias.",neutral,0.758177
+297,C0288,2026-03-01,reproducción,cerrado,"Pésimo servicio, la aplicación se cierra sola cuando abro una lista. Muy mal.",negative,0.951398
+298,C0289,2026-01-19,otro,cerrado,"Cordial saludo, no me aparece la letra de las canciones. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.800022
+299,C0289,2026-04-30,facturación,cerrado,"Hola, me encanta la aplicación. Tuve un inconveniente: no me ha llegado la factura de este mes. Gracias, quedó resuelto en minutos.",neutral,0.51378
+300,C0292,2026-01-24,facturación,abierto,"Excelente atención la de ustedes. Tuve un inconveniente: no me ha llegado la factura de este mes. Sigan así, muy buen servicio.",neutral,0.441401
+301,C0296,2026-03-20,reproducción,abierto,Llevo días con el mismo problema: la música se corta a mitad de las canciones. Quiero que me devuelvan el dinero.,negative,0.828751
+302,C0296,2026-06-05,cuenta,abierto,"estoy muy molesto, no me llega el correo para cambiar la contraseña. estoy pensando en pasarme a otra plataforma.",negative,0.861216
+303,C0296,2026-01-09,facturación,cerrado,"Cordial saludo, no me aplicaron el descuento que me ofrecieron. Quedo atento a la respuesta.",negative,0.670434
+304,C0297,2026-06-05,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: me siguen cobrando un plan que ya cambié. Muy mal.,negative,0.939308
+305,C0298,2026-03-02,cuenta,cerrado,"Buenas, aparece un dispositivo que no es mío en la cuenta. La atención fue amable, pero el problema sigue igual.",negative,0.6648
+306,C0298,2026-04-25,cuenta,cerrado,"Cordial saludo, no me llega el correo para cambiar la contraseña. ¿Qué debo hacer?",negative,0.729355
+307,C0298,2026-06-27,cuenta,cerrado,"Buenas, el plan familiar no me deja agregar a otra persona. Quedo atento a la respuesta.",neutral,0.619559
+308,C0300,2026-02-28,facturación,abierto,Es la tercera vez que escribo y nadie resuelve: me siguen cobrando un plan que ya cambié. Quiero que me devuelvan el dinero.,negative,0.878797
+309,C0302,2026-05-24,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque no encuentro cómo actualizar el medio de pago. Muy amables, todo funcionó perfecto.",positive,0.560671
+310,C0302,2026-04-08,reproducción,cerrado,Llevo días con el mismo problema: las descargas no funcionan sin conexión. Quiero que me devuelvan el dinero.,negative,0.829952
+311,C0302,2026-01-29,cuenta,cerrado,"Pésimo servicio, aparece un dispositivo que no es mío en la cuenta. Nadie me da respuesta.",negative,0.926137
+312,C0303,2026-03-14,reproducción,cerrado,"Gracias por responder tan rápido. Les escribo porque no me deja reproducir en el televisor. Ya quedó solucionado, muchas gracias.",positive,0.466696
+313,C0304,2026-02-03,otro,cerrado,"buenas, las recomendaciones no tienen nada que ver con lo que escucho. la atencion fue amable, pero el problema sigue igual.",negative,0.575596
+314,C0305,2026-06-05,reproducción,cerrado,"Cordial saludo, las descargas no funcionan sin conexión. ¿Me pueden indicar cómo resolverlo?",negative,0.505212
+315,C0306,2026-01-20,reproducción,cerrado,"Hola, una consulta: las canciones se quedan cargando y no reproducen. Gracias.",neutral,0.553831
+316,C0308,2026-05-31,reproducción,cerrado,De verdad estoy cansado de esto: las descargas no funcionan sin conexión. Pago todos los meses para esto.,negative,0.895782
+317,C0309,2026-03-15,reproducción,cerrado,"Buenas, no me deja reproducir en el televisor. ¿Es un problema general o solo de mi cuenta?",negative,0.737597
+318,C0309,2026-03-08,otro,cerrado,"Buenas tardes, no encuentro varios artistas que antes estaban en el catálogo. ¿Qué debo hacer?",negative,0.514144
+319,C0309,2026-03-29,facturación,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque me llegó un cargo que no reconozco. Mil gracias por la atención.",positive,0.77326
+320,C0311,2026-04-20,facturación,cerrado,"Estoy muy molesto, me siguen cobrando un plan que ya cambié!! Necesito una solución ya!!",negative,0.892953
+321,C0313,2026-02-17,otro,cerrado,"Estoy muy molesto, el modo carro no se conecta por bluetooth. Si no lo arreglan cancelo la suscripción.",negative,0.87461
+322,C0314,2026-05-11,facturación,cerrado,Llevo días con el mismo problema: el cobro en mi tarjeta no coincide con el valor del plan. Nadie me da respuesta.,negative,0.750705
+323,C0315,2026-03-08,facturación,cerrado,"Otra vez lo mismo, el cobro en mi tarjeta no coincide con el valor del plan. Muy mal.",negative,0.936076
+324,C0316,2026-05-08,cuenta,cerrado,"Buen día, no puedo cambiar el correo registrado. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.680409
+325,C0316,2026-03-22,cuenta,cerrado,"Cordial saludo, no puedo iniciar sesión desde el celular nuevo. Quedo atento a la respuesta.",negative,0.482168
+326,C0317,2026-03-14,facturación,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque me cobraron dos veces la mensualidad de este mes. Mil gracias por la atención.",positive,0.835209
+327,C0317,2026-01-30,otro,cerrado,"hola, llevo años con ustedes y estoy muy contento. tuve un inconveniente: las recomendaciones no tienen nada que ver con lo que escucho. muy amables, todo funciono perfecto.",positive,0.765279
+328,C0318,2026-03-01,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: me llegó un cargo que no reconozco. Necesito una solución ya.,negative,0.836924
+329,C0320,2026-06-25,cuenta,abierto,"Buen día, primero que todo muy buen servicio. Les escribo porque no puedo cambiar el correo registrado. Sigan así, muy buen servicio.",positive,0.741014
+330,C0322,2026-06-24,facturación,abierto,"Buen día, no me aplicaron el descuento que me ofrecieron. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.915138
+331,C0324,2026-06-28,otro,cerrado,"Estoy muy molesto, me llegan demasiadas notificaciones. Si no lo arreglan cancelo la suscripción.",negative,0.886494
+332,C0324,2026-01-19,reproducción,abierto,"Hola, las canciones se quedan cargando y no reproducen. Quedo atento a la respuesta.",neutral,0.585495
+333,C0325,2026-02-21,cuenta,cerrado,Excelente atención la de ustedes. Les escribo porque no encuentro cómo actualizar el medio de pago. Mil gracias por la atención.,positive,0.64623
+334,C0326,2026-06-20,otro,cerrado,"hola, gracias por la ayuda de la vez pasada. les escribo porque la aplicacion consume mucha bateria. muy amables, todo funciono perfecto.",positive,0.736515
+335,C0326,2026-04-28,cuenta,cerrado,"Hola, una consulta: me pide verificar la cuenta cada vez que entro. ¿Qué debo hacer?",neutral,0.665384
+336,C0327,2026-04-17,otro,cerrado,"Pésimo servicio, el modo carro no se conecta por bluetooth. Así no vale la pena seguir pagando.",negative,0.95428
+337,C0327,2026-01-10,facturación,cerrado,"Otra vez lo mismo, el cobro en mi tarjeta no coincide con el valor del plan. Espero que esta vez sí respondan.",negative,0.789023
+338,C0330,2026-06-26,facturación,abierto,Es la tercera vez que escribo y nadie resuelve: me siguen cobrando un plan que ya cambié. Si no lo arreglan cancelo la suscripción.,negative,0.852815
+339,C0332,2026-04-16,reproducción,cerrado,"Hola, la calidad del audio bajó mucho desde la última actualización. ¿Es un problema general o solo de mi cuenta?",negative,0.516284
+340,C0335,2026-06-26,otro,cerrado,"Buenas, las recomendaciones no tienen nada que ver con lo que escucho. ¿Es un problema general o solo de mi cuenta?",neutral,0.699233
+341,C0335,2026-01-05,reproducción,cerrado,"buenas, la calidad del audio bajo mucho desde la ultima actualizacion. agradezco la informacion.",positive,0.709185
+342,C0336,2026-03-17,facturación,cerrado,"Excelente atención la de ustedes. Tuve un inconveniente: el pago aparece rechazado aunque la tarjeta tiene cupo. Sigan así, muy buen servicio.",neutral,0.4709
+343,C0337,2026-02-02,otro,cerrado,"Buen día, me sale publicidad aunque tengo un plan pago. La atención fue amable, pero el problema sigue igual.",negative,0.736059
+344,C0338,2026-01-08,cuenta,cerrado,"Buenas tardes, no puedo cambiar el correo registrado. ¿Me pueden indicar cómo resolverlo?",neutral,0.558673
+345,C0340,2026-05-21,otro,cerrado,"hola, una consulta: no encuentro varios artistas que antes estaban en el catalogo. quedo atento a la respuesta.",neutral,0.70701
+346,C0340,2026-01-13,facturación,cerrado,"Inaceptable, me cobraron dos veces la mensualidad de este mes. Así no vale la pena seguir pagando.",negative,0.9445
+347,C0341,2026-04-11,otro,cerrado,"Pésimo servicio, el modo carro no se conecta por bluetooth. Muy mal.",negative,0.951781
+348,C0342,2026-01-04,facturación,cerrado,"Buen día, no me ha llegado la factura de este mes. ¿Me pueden indicar cómo resolverlo?",negative,0.534563
+349,C0343,2026-06-15,facturación,cerrado,"Qué decepción, no me ha llegado la factura de este mes. Así no vale la pena seguir pagando.",negative,0.959012
+350,C0343,2026-06-14,cuenta,cerrado,"Hola, el plan familiar no me deja agregar a otra persona. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.879756
+351,C0343,2026-02-14,facturación,cerrado,"Qué decepción, no me aplicaron el descuento que me ofrecieron!! Pago todos los meses para esto!!",negative,0.950878
+352,C0344,2026-05-29,cuenta,cerrado,"Buenas tardes, el plan familiar no me deja agregar a otra persona. La atención fue amable, pero el problema sigue igual.",negative,0.716215
+353,C0345,2026-01-26,reproducción,cerrado,"Buenas tardes, se me borraron las listas que tenía guardadas. ¿Me pueden indicar cómo resolverlo?",negative,0.605093
+354,C0348,2026-03-28,facturación,cerrado,Llevo días con el mismo problema: me cobraron dos veces la mensualidad de este mes. Quiero que me devuelvan el dinero.,negative,0.780582
+355,C0348,2026-03-22,cuenta,abierto,"Estoy muy molesto, no me llega el correo para cambiar la contraseña!! Muy mal!!",negative,0.939902
+356,C0349,2026-03-18,reproducción,cerrado,LLEVO DÍAS CON EL MISMO PROBLEMA: LA CALIDAD DEL AUDIO BAJÓ MUCHO DESDE LA ÚLTIMA ACTUALIZACIÓN. SI NO LO ARREGLAN CANCELO LA SUSCRIPCIÓN.,negative,0.82649
+357,C0350,2026-06-05,reproducción,abierto,"Otra vez lo mismo, la calidad del audio bajó mucho desde la última actualización. Así no vale la pena seguir pagando.",negative,0.908454
+358,C0350,2026-04-02,reproducción,cerrado,"Hola, las canciones se quedan cargando y no reproducen. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.894818
+359,C0351,2026-01-30,otro,abierto,"Qué decepción, no me aparece la letra de las canciones. Espero que esta vez sí respondan.",negative,0.941487
+360,C0356,2026-05-19,otro,cerrado,"Buen día, no me aparece la letra de las canciones. ¿Qué debo hacer?",negative,0.708405
+361,C0356,2026-03-08,cuenta,cerrado,"PÉSIMO SERVICIO, NO PUEDO CAMBIAR EL CORREO REGISTRADO. NECESITO UNA SOLUCIÓN YA.",negative,0.877933
+363,C0358,2026-04-22,reproducción,cerrado,"Buen día, la calidad del audio bajó mucho desde la última actualización. ¿Es un problema general o solo de mi cuenta?",neutral,0.484205
+364,C0359,2026-03-08,reproducción,cerrado,"Buenas tardes, se me borraron las listas que tenía guardadas. ¿Me pueden indicar cómo resolverlo?",negative,0.605093
+365,C0360,2026-02-20,cuenta,cerrado,"Inaceptable, no encuentro cómo actualizar el medio de pago. Estoy pensando en pasarme a otra plataforma.",negative,0.850195
+366,C0362,2026-01-09,otro,cerrado,"Pésimo servicio, las recomendaciones no tienen nada que ver con lo que escucho. Pago todos los meses para esto.",negative,0.942985
+367,C0363,2026-03-21,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: me cobraron dos veces la mensualidad de este mes. Estoy pensando en pasarme a otra plataforma.,negative,0.769095
+368,C0364,2026-04-22,facturación,cerrado,"Buenas tardes, el cobro en mi tarjeta no coincide con el valor del plan. Gracias.",neutral,0.619965
+369,C0366,2026-04-12,reproducción,cerrado,"Hola, me encanta la aplicación. Les escribo porque la calidad del audio bajó mucho desde la última actualización. Muy amables, todo funcionó perfecto.",positive,0.918792
+370,C0366,2026-06-04,otro,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque no encuentro varios artistas que antes estaban en el catálogo. Ya quedó solucionado, muchas gracias.",positive,0.826531
+371,C0370,2026-04-27,reproducción,cerrado,"Hola, una consulta: no me deja reproducir en el televisor. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.880592
+372,C0372,2026-01-30,reproducción,abierto,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: la calidad del audio bajó mucho desde la última actualización. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",neutral,0.462144
+373,C0372,2026-03-03,reproducción,abierto,"Buenas, no me deja reproducir en el televisor. La atención fue amable, pero el problema sigue igual.",negative,0.818387
+374,C0373,2026-02-19,facturación,cerrado,"Buenas tardes, me llegó un cargo que no reconozco. ¿Me pueden indicar cómo resolverlo?",neutral,0.74255
+375,C0375,2026-03-20,cuenta,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque no me llega el correo para cambiar la contraseña. Muy amables, todo funcionó perfecto.",positive,0.73512
+376,C0375,2026-03-17,otro,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque las recomendaciones no tienen nada que ver con lo que escucho. Muy amables, todo funcionó perfecto.",positive,0.859788
+377,C0376,2026-04-24,facturación,abierto,"Estoy muy molesto, no me aplicaron el descuento que me ofrecieron. Si no lo arreglan cancelo la suscripción.",negative,0.897022
+378,C0376,2026-03-09,facturación,abierto,"Qué decepción, me siguen cobrando un plan que ya cambié. Quiero que me devuelvan el dinero.",negative,0.94138
+379,C0376,2026-05-26,reproducción,cerrado,"Hola, las descargas no funcionan sin conexión. La atención fue amable, pero el problema sigue igual.",negative,0.680524
+380,C0376,2026-01-13,cuenta,cerrado,"Ya no sé qué más hacer, no encuentro cómo actualizar el medio de pago. Nadie me da respuesta.",negative,0.827217
+381,C0377,2026-05-02,cuenta,cerrado,Llevo días con el mismo problema: el plan familiar no me deja agregar a otra persona!! Pago todos los meses para esto!!,negative,0.842715
+382,C0379,2026-03-26,reproducción,cerrado,"Buenas, no me deja reproducir en el televisor. Quedo atento a la respuesta.",negative,0.554284
+383,C0379,2026-02-17,reproducción,abierto,"Buenas tardes, no me deja reproducir en el televisor. ¿Es un problema general o solo de mi cuenta?",negative,0.72927
+384,C0381,2026-03-02,cuenta,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque me pide verificar la cuenta cada vez que entro. Ya quedó solucionado, muchas gracias.",positive,0.77595
+385,C0381,2026-01-11,facturación,cerrado,"Ya no sé qué más hacer, el cobro en mi tarjeta no coincide con el valor del plan. Necesito una solución ya.",negative,0.77092
+386,C0388,2026-03-03,otro,abierto,"Hola, la aplicación consume mucha batería. La atención fue amable, pero el problema sigue igual.",negative,0.717531
+387,C0390,2026-05-11,reproducción,cerrado,"Buenas, se me borraron las listas que tenía guardadas. Quedo atento a la respuesta.",negative,0.552258
+388,C0390,2026-03-24,reproducción,cerrado,Es la tercera vez que escribo y nadie resuelve: la calidad del audio bajó mucho desde la última actualización. Muy mal.,negative,0.94427
+389,C0390,2026-05-12,otro,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque me sale publicidad aunque tengo un plan pago. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.835874
+390,C0392,2026-03-31,reproducción,cerrado,"Buenas tardes, se me borraron las listas que tenía guardadas. ¿Me pueden indicar cómo resolverlo?",negative,0.605093
+391,C0392,2026-05-01,cuenta,cerrado,"Cordial saludo, me pide verificar la cuenta cada vez que entro. Agradezco la respuesta rápida, aunque no me solucionaron nada.",neutral,0.451185
+392,C0394,2026-03-23,cuenta,cerrado,"Buen día, no encuentro cómo actualizar el medio de pago. Agradezco la información.",negative,0.567304
+393,C0394,2026-02-10,facturación,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque no me ha llegado la factura de este mes. Muy amables, todo funcionó perfecto.",positive,0.807645
+394,C0394,2026-03-31,reproducción,cerrado,"Buenas, no me deja reproducir en el televisor. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.912836
+395,C0396,2026-03-01,reproducción,cerrado,"Cordial saludo, las descargas no funcionan sin conexión. La atención fue amable, pero el problema sigue igual.",negative,0.713546
+396,C0400,2026-01-14,reproducción,cerrado,"Estoy muy molesto, la calidad del audio bajó mucho desde la última actualización. Muy mal.",negative,0.947945
+397,C0400,2026-05-13,otro,cerrado,Llevo días con el mismo problema: las recomendaciones no tienen nada que ver con lo que escucho. Muy mal.,negative,0.91225
+398,C0404,2026-04-29,cuenta,abierto,"Estoy muy molesto, no me llega el correo para cambiar la contraseña. Nadie me da respuesta.",negative,0.881254
+399,C0407,2026-02-12,cuenta,cerrado,"Buenas, no me llega el correo para cambiar la contraseña. ¿Es un problema general o solo de mi cuenta?",negative,0.698933
+400,C0409,2026-04-12,cuenta,abierto,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque no me llega el correo para cambiar la contraseña. Ya quedó solucionado, muchas gracias.",positive,0.695043
+401,C0410,2026-02-20,facturación,cerrado,"gracias por responder tan rapido. les escribo porque me siguen cobrando un plan que ya cambie. lo comento solo para que lo tengan en cuenta, por lo demas todo excelente.",positive,0.636362
+402,C0413,2026-02-06,facturación,cerrado,"Hola, una consulta: me cobraron dos veces la mensualidad de este mes. La atención fue amable, pero el problema sigue igual.",negative,0.552708
+403,C0413,2026-03-24,otro,abierto,"Hola, llevo años con ustedes y estoy muy contento. Tuve un inconveniente: me sale publicidad aunque tengo un plan pago. Sigan así, muy buen servicio.",positive,0.553913
+404,C0414,2026-04-07,facturación,cerrado,"Otra vez lo mismo, el pago aparece rechazado aunque la tarjeta tiene cupo!! Así no vale la pena seguir pagando!!",negative,0.912354
+405,C0414,2026-06-19,otro,cerrado,LLEVO DÍAS CON EL MISMO PROBLEMA: NO ENCUENTRO VARIOS ARTISTAS QUE ANTES ESTABAN EN EL CATÁLOGO. ESPERO QUE ESTA VEZ SÍ RESPONDAN.,negative,0.849847
+406,C0416,2026-01-27,cuenta,cerrado,"Buenas tardes, no puedo iniciar sesión desde el celular nuevo. Agradezco la información.",negative,0.590359
+407,C0417,2026-05-21,facturación,abierto,"Hola, llevo años con ustedes y estoy muy contento. Tuve un inconveniente: me llegó un cargo que no reconozco. Sigan así, muy buen servicio.",positive,0.62501
+408,C0419,2026-03-07,otro,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: no me aparece la letra de las canciones. Muy amables, todo funcionó perfecto.",neutral,0.351168
+409,C0423,2026-03-30,facturación,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Tuve un inconveniente: me siguen cobrando un plan que ya cambié. Sigan así, muy buen servicio.",positive,0.635686
+410,C0424,2026-05-03,cuenta,cerrado,De verdad estoy cansado de esto: no puedo iniciar sesión desde el celular nuevo. Muy mal.,negative,0.94462
+411,C0424,2026-02-20,facturación,cerrado,"PÉSIMO SERVICIO, ME COBRARON DOS VECES LA MENSUALIDAD DE ESTE MES. NECESITO UNA SOLUCIÓN YA.",negative,0.897618
+412,C0425,2026-06-02,cuenta,cerrado,"Excelente atención la de ustedes. Les escribo porque me pide verificar la cuenta cada vez que entro. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.795395
+413,C0426,2026-03-14,reproducción,cerrado,"Hola, se me borraron las listas que tenía guardadas. ¿Qué debo hacer?",negative,0.725675
+414,C0426,2026-02-26,cuenta,abierto,Excelente atención la de ustedes. Les escribo porque no me llega el correo para cambiar la contraseña. Mil gracias por la atención.,positive,0.467718
+415,C0427,2026-01-24,facturación,cerrado,"Gracias por responder tan rápido. Les escribo porque me llegó un cargo que no reconozco. Ya quedó solucionado, muchas gracias.",positive,0.627531
+416,C0427,2026-05-05,facturación,abierto,"Buenas tardes, me cobraron dos veces la mensualidad de este mes. Gracias.",neutral,0.702943
+417,C0430,2026-06-15,facturación,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque me llegó un cargo que no reconozco. Sigan así, muy buen servicio.",positive,0.879193
+418,C0431,2026-01-20,otro,cerrado,ES LA TERCERA VEZ QUE ESCRIBO Y NADIE RESUELVE: ME LLEGAN DEMASIADAS NOTIFICACIONES. ASÍ NO VALE LA PENA SEGUIR PAGANDO.,negative,0.916821
+419,C0432,2026-01-06,reproducción,cerrado,"Cordial saludo, las descargas no funcionan sin conexión. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.876895
+420,C0432,2026-04-03,otro,cerrado,"Estoy muy molesto, no encuentro varios artistas que antes estaban en el catálogo!! Nadie me da respuesta!!",negative,0.904568
+421,C0433,2026-03-28,facturación,cerrado,Llevo días con el mismo problema: me siguen cobrando un plan que ya cambié. Espero que esta vez sí respondan.,negative,0.732633
+422,C0436,2026-02-06,cuenta,cerrado,"Hola, no me llega el correo para cambiar la contraseña. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.90165
+423,C0437,2026-02-11,reproducción,cerrado,"Excelente atención la de ustedes. Les escribo porque la aplicación se cierra sola cuando abro una lista. Ya quedó solucionado, muchas gracias.",positive,0.705088
+424,C0439,2026-04-13,otro,cerrado,"Buenas, me llegan demasiadas notificaciones. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.744585
+425,C0440,2026-05-03,reproducción,cerrado,De verdad estoy cansado de esto: no me deja reproducir en el televisor. Pago todos los meses para esto.,negative,0.918202
+426,C0440,2026-01-22,facturación,cerrado,"buenas tardes, no me ha llegado la factura de este mes. me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.871086
+427,C0442,2026-02-03,otro,abierto,"hola, llevo años con ustedes y estoy muy contento. les escribo porque no me aparece la letra de las canciones. ya quedo solucionado, muchas gracias.",positive,0.801165
+428,C0443,2026-04-15,otro,abierto,"Cordial saludo, las recomendaciones no tienen nada que ver con lo que escucho. ¿Es un problema general o solo de mi cuenta?",neutral,0.653923
+429,C0446,2026-05-08,otro,cerrado,"Buenas, el modo carro no se conecta por bluetooth. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.846913
+430,C0446,2026-01-05,facturación,cerrado,"Cordial saludo, no me aplicaron el descuento que me ofrecieron. ¿Es un problema general o solo de mi cuenta?",negative,0.748061
+431,C0446,2026-02-15,cuenta,cerrado,"Buen día, el plan familiar no me deja agregar a otra persona. ¿Me pueden indicar cómo resolverlo?",neutral,0.494124
+432,C0446,2026-03-21,facturación,abierto,"buen dia, me cobraron dos veces la mensualidad de este mes. que debo hacer?",neutral,0.716338
+433,C0450,2026-06-28,reproducción,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque se me borraron las listas que tenía guardadas. Sigan así, muy buen servicio.",positive,0.5848
+434,C0452,2026-06-09,reproducción,cerrado,"Buenas, la aplicación se cierra sola cuando abro una lista. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.630722
+435,C0452,2026-06-12,facturación,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: no me ha llegado la factura de este mes. Muy amables, todo funcionó perfecto.",neutral,0.433653
+436,C0454,2026-05-29,reproducción,cerrado,"Gracias por responder tan rápido. Les escribo porque la calidad del audio bajó mucho desde la última actualización. Ya quedó solucionado, muchas gracias.",positive,0.740851
+437,C0455,2026-03-13,facturación,cerrado,"Qué decepción, no me ha llegado la factura de este mes!! Quiero que me devuelvan el dinero!!",negative,0.940345
+438,C0455,2026-02-03,cuenta,cerrado,"Buenas, me pide verificar la cuenta cada vez que entro. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.802767
+439,C0456,2026-03-03,reproducción,cerrado,"Inaceptable, las canciones se quedan cargando y no reproducen. Si no lo arreglan cancelo la suscripción.",negative,0.91141
+440,C0456,2026-02-15,reproducción,cerrado,"Gracias por responder tan rápido. Les escribo porque no me deja reproducir en el televisor. Muy amables, todo funcionó perfecto.",positive,0.791445
+441,C0458,2026-01-02,reproducción,abierto,Es la tercera vez que escribo y nadie resuelve: no me deja reproducir en el televisor. Quiero que me devuelvan el dinero.,negative,0.89122
+442,C0458,2026-04-26,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque no puedo iniciar sesión desde el celular nuevo. Ya quedó solucionado, muchas gracias.",neutral,0.539428
+443,C0461,2026-04-20,otro,cerrado,"inaceptable, las recomendaciones no tienen nada que ver con lo que escucho. asi no vale la pena seguir pagando.",negative,0.936299
+444,C0461,2026-06-17,reproducción,cerrado,"hola, una consulta: no me deja reproducir en el televisor. me pueden indicar como resolverlo?",negative,0.545531
+445,C0462,2026-01-22,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: no me aplicaron el descuento que me ofrecieron. Necesito una solución ya.,negative,0.846314
+446,C0466,2026-03-04,facturación,cerrado,"Buenas, el pago aparece rechazado aunque la tarjeta tiene cupo. La atención fue amable, pero el problema sigue igual.",negative,0.649211
+447,C0468,2026-05-13,otro,cerrado,"Buenas, no me aparece la letra de las canciones. ¿Me pueden indicar cómo resolverlo?",negative,0.551271
+448,C0469,2026-05-19,otro,cerrado,"Hola, no me aparece la letra de las canciones. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.883292
+449,C0470,2026-01-18,otro,cerrado,"Otra vez lo mismo, no me aparece la letra de las canciones. Muy mal.",negative,0.938257
+450,C0471,2026-06-13,reproducción,cerrado,"Qué decepción, las canciones se quedan cargando y no reproducen. Muy mal.",negative,0.957933
+451,C0471,2026-02-22,cuenta,cerrado,"Inaceptable, el plan familiar no me deja agregar a otra persona. Pago todos los meses para esto.",negative,0.914132
+452,C0471,2026-03-22,reproducción,cerrado,"Qué decepción, se me borraron las listas que tenía guardadas!! Espero que esta vez sí respondan!!",negative,0.947886
+453,C0471,2026-05-05,cuenta,cerrado,"Estoy muy molesto, no puedo iniciar sesión desde el celular nuevo. Necesito una solución ya.",negative,0.87704
+454,C0473,2026-06-16,cuenta,abierto,"Excelente atención la de ustedes. Les escribo porque aparece un dispositivo que no es mío en la cuenta. Ya quedó solucionado, muchas gracias.",positive,0.685249
+455,C0476,2026-05-19,facturación,abierto,"Excelente atención la de ustedes. Les escribo porque no me ha llegado la factura de este mes. Gracias, quedó resuelto en minutos.",positive,0.634247
+456,C0476,2026-02-01,reproducción,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque se me borraron las listas que tenía guardadas. Sigan así, muy buen servicio.",positive,0.813935
+457,C0477,2026-06-17,reproducción,cerrado,"QUÉ DECEPCIÓN, LAS DESCARGAS NO FUNCIONAN SIN CONEXIÓN. QUIERO QUE ME DEVUELVAN EL DINERO.",negative,0.9138
+458,C0477,2026-01-23,cuenta,abierto,"Hola, una consulta: el plan familiar no me deja agregar a otra persona. Agradezco la información.",neutral,0.55555
+459,C0478,2026-01-06,cuenta,cerrado,De verdad estoy cansado de esto: no me llega el correo para cambiar la contraseña!! Muy mal!!,negative,0.947395
+460,C0478,2026-05-09,reproducción,cerrado,Llevo días con el mismo problema: la música se corta a mitad de las canciones!! Si no lo arreglan cancelo la suscripción!!,negative,0.840719
+461,C0478,2026-01-23,facturación,cerrado,"inaceptable, el pago aparece rechazado aunque la tarjeta tiene cupo. quiero que me devuelvan el dinero.",negative,0.90587
+462,C0478,2026-03-25,reproducción,cerrado,"Pésimo servicio, la música se corta a mitad de las canciones. Quiero que me devuelvan el dinero.",negative,0.938924
+463,C0478,2026-05-01,reproducción,abierto,"Qué decepción, la música se corta a mitad de las canciones. Espero que esta vez sí respondan.",negative,0.947596
+464,C0478,2026-01-18,reproducción,abierto,"Hola, una consulta: la aplicación se cierra sola cuando abro una lista. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.849697
+465,C0478,2026-05-23,facturación,cerrado,"Estoy muy molesto, me cobraron dos veces la mensualidad de este mes. Necesito una solución ya.",negative,0.885675
+466,C0478,2026-06-07,cuenta,cerrado,Llevo días con el mismo problema: no encuentro cómo actualizar el medio de pago. Pago todos los meses para esto.,negative,0.806385
+467,C0478,2026-05-01,facturación,cerrado,"ESTOY MUY MOLESTO, ME COBRARON DOS VECES LA MENSUALIDAD DE ESTE MES. MUY MAL.",negative,0.94167
+468,C0479,2026-02-03,cuenta,cerrado,"buenas tardes, aparece un dispositivo que no es mio en la cuenta. que debo hacer?",neutral,0.601279
+469,C0479,2026-01-03,reproducción,cerrado,"Hola, me encanta la aplicación. Les escribo porque no me deja reproducir en el televisor. Ya quedó solucionado, muchas gracias.",positive,0.613296
+470,C0479,2026-05-24,cuenta,cerrado,"Buen día, no encuentro cómo actualizar el medio de pago. ¿Me pueden indicar cómo resolverlo?",negative,0.524193
+471,C0481,2026-06-09,facturación,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: me cobraron dos veces la mensualidad de este mes. Mil gracias por la atención.",neutral,0.542697
+472,C0482,2026-02-16,reproducción,abierto,"Gracias por responder tan rápido. Les escribo porque las descargas no funcionan sin conexión. Ya quedó solucionado, muchas gracias.",neutral,0.466423
+473,C0482,2026-04-11,reproducción,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque la música se corta a mitad de las canciones. Muy amables, todo funcionó perfecto.",positive,0.841925
+474,C0483,2026-01-26,cuenta,abierto,"Hola, una consulta: no puedo cambiar el correo registrado. ¿Me pueden indicar cómo resolverlo?",neutral,0.552354
+475,C0485,2026-01-24,otro,cerrado,"Cordial saludo, el modo carro no se conecta por bluetooth. La atención fue amable, pero el problema sigue igual.",negative,0.695241
+476,C0488,2026-04-05,reproducción,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque las descargas no funcionan sin conexión. Sigan así, muy buen servicio.",positive,0.812003
+477,C0488,2026-05-12,reproducción,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: no me deja reproducir en el televisor. Sigan así, muy buen servicio.",negative,0.374383
+478,C0489,2026-03-25,otro,cerrado,"Hola, el modo carro no se conecta por bluetooth. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.882753
+479,C0489,2026-04-16,reproducción,cerrado,"Cordial saludo, no me deja reproducir en el televisor. ¿Me pueden indicar cómo resolverlo?",negative,0.66583
+480,C0490,2026-05-19,reproducción,cerrado,"hola, la aplicacion se cierra sola cuando abro una lista. agradezco la respuesta rapida, aunque no me solucionaron nada.",neutral,0.473859
+481,C0493,2026-06-22,otro,cerrado,"Hola, no encuentro varios artistas que antes estaban en el catálogo. Gracias.",negative,0.500877
+482,C0496,2026-01-07,cuenta,cerrado,De verdad estoy cansado de esto: no puedo cambiar el correo registrado. Estoy pensando en pasarme a otra plataforma.,negative,0.857304
+483,C0497,2026-06-10,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: el pago aparece rechazado aunque la tarjeta tiene cupo. Quiero que me devuelvan el dinero.,negative,0.845096
+484,C0497,2026-04-29,reproducción,cerrado,"Buenas, se me borraron las listas que tenía guardadas. ¿Es un problema general o solo de mi cuenta?",negative,0.741268
+485,C0497,2026-01-23,otro,cerrado,DE VERDAD ESTOY CANSADO DE ESTO: NO ME APARECE LA LETRA DE LAS CANCIONES. NADIE ME DA RESPUESTA.,negative,0.918985
+486,C0499,2026-05-15,reproducción,cerrado,Llevo días con el mismo problema: la calidad del audio bajó mucho desde la última actualización!! Si no lo arreglan cancelo la suscripción!!,negative,0.835234
+487,C0499,2026-06-19,otro,cerrado,Es la tercera vez que escribo y nadie resuelve: no encuentro varios artistas que antes estaban en el catálogo. Muy mal.,negative,0.938651
+488,C0499,2026-06-09,facturación,cerrado,"Hola, me encanta la aplicación. Tuve un inconveniente: me cobraron dos veces la mensualidad de este mes. Ya quedó solucionado, muchas gracias.",neutral,0.462793
+489,C0500,2026-03-20,reproducción,cerrado,"Hola, una consulta: la aplicación se cierra sola cuando abro una lista. ¿Es un problema general o solo de mi cuenta?",negative,0.572926
+490,C0503,2026-03-26,otro,cerrado,"Buen día, las recomendaciones no tienen nada que ver con lo que escucho. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.817106
+491,C0503,2026-03-01,reproducción,cerrado,De verdad estoy cansado de esto: se me borraron las listas que tenía guardadas. Quiero que me devuelvan el dinero.,negative,0.90315
+492,C0503,2026-06-02,facturación,cerrado,"Buen día, no me ha llegado la factura de este mes. Agradezco la información.",negative,0.594366
+493,C0503,2026-01-31,cuenta,cerrado,"Inaceptable, el plan familiar no me deja agregar a otra persona. Si no lo arreglan cancelo la suscripción.",negative,0.904839
+494,C0504,2026-01-09,cuenta,cerrado,Es la tercera vez que escribo y nadie resuelve: aparece un dispositivo que no es mío en la cuenta. Pago todos los meses para esto.,negative,0.715885
+495,C0505,2026-06-03,reproducción,cerrado,"Estoy muy molesto, no me deja reproducir en el televisor. Muy mal.",negative,0.942125
+496,C0506,2026-06-20,reproducción,cerrado,"buen dia, primero que todo muy buen servicio. tuve un inconveniente: la calidad del audio bajo mucho desde la ultima actualizacion. lo comento solo para que lo tengan en cuenta, por lo demas todo excelente.",positive,0.364975
+497,C0506,2026-01-15,otro,abierto,"Hola, me encanta la aplicación. Les escribo porque no me aparece la letra de las canciones. Sigan así, muy buen servicio.",positive,0.783637
+498,C0507,2026-05-08,cuenta,cerrado,"Qué decepción, no puedo iniciar sesión desde el celular nuevo. Si no lo arreglan cancelo la suscripción.",negative,0.931381
+499,C0507,2026-03-12,otro,cerrado,"Qué decepción, las recomendaciones no tienen nada que ver con lo que escucho. Quiero que me devuelvan el dinero.",negative,0.93358
+500,C0508,2026-05-23,cuenta,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Tuve un inconveniente: me pide verificar la cuenta cada vez que entro. Gracias, quedó resuelto en minutos.",neutral,0.46406
+501,C0509,2026-05-06,otro,cerrado,"INACEPTABLE, ME LLEGAN DEMASIADAS NOTIFICACIONES. ESTOY PENSANDO EN PASARME A OTRA PLATAFORMA.",negative,0.886771
+502,C0511,2026-05-10,cuenta,abierto,"Buen día, no puedo cambiar el correo registrado. Agradezco la información.",neutral,0.529413
+503,C0512,2026-03-03,reproducción,cerrado,"Buenas, se me borraron las listas que tenía guardadas. Gracias.",negative,0.805949
+504,C0512,2026-05-05,otro,abierto,Gracias por responder tan rápido. Les escribo porque me llegan demasiadas notificaciones. Mil gracias por la atención.,positive,0.846056
+505,C0513,2026-04-24,reproducción,cerrado,"Buenas, las descargas no funcionan sin conexión. ¿Es un problema general o solo de mi cuenta?",negative,0.631869
+506,C0515,2026-06-10,otro,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque las recomendaciones no tienen nada que ver con lo que escucho. Mil gracias por la atención.",positive,0.869297
+507,C0515,2026-05-25,cuenta,cerrado,"Hola, una consulta: aparece un dispositivo que no es mío en la cuenta. Quedo atento a la respuesta.",neutral,0.782273
+508,C0516,2026-04-24,cuenta,cerrado,"Cordial saludo, no encuentro cómo actualizar el medio de pago. ¿Es un problema general o solo de mi cuenta?",negative,0.694269
+509,C0517,2026-04-29,reproducción,cerrado,Llevo días con el mismo problema: la aplicación se cierra sola cuando abro una lista. Pago todos los meses para esto.,negative,0.816863
+510,C0517,2026-03-11,facturación,cerrado,Llevo días con el mismo problema: el pago aparece rechazado aunque la tarjeta tiene cupo. Estoy pensando en pasarme a otra plataforma.,negative,0.682094
+511,C0518,2026-01-15,reproducción,cerrado,"Gracias por responder tan rápido. Les escribo porque la calidad del audio bajó mucho desde la última actualización. Ya quedó solucionado, muchas gracias.",positive,0.740851
+512,C0519,2026-02-25,otro,cerrado,"Buenas, me sale publicidad aunque tengo un plan pago. ¿Me pueden indicar cómo resolverlo?",neutral,0.635555
+513,C0520,2026-05-28,facturación,cerrado,"Pésimo servicio, no me ha llegado la factura de este mes. Necesito una solución ya.",negative,0.896012
+514,C0521,2026-06-25,facturación,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque me siguen cobrando un plan que ya cambié. Ya quedó solucionado, muchas gracias.",positive,0.855433
+515,C0521,2026-04-05,reproducción,cerrado,"Cordial saludo, las canciones se quedan cargando y no reproducen. ¿Es un problema general o solo de mi cuenta?",negative,0.759094
+516,C0522,2026-02-11,otro,cerrado,"Hola, me sale publicidad aunque tengo un plan pago. ¿Es un problema general o solo de mi cuenta?",negative,0.506759
+517,C0522,2026-04-08,facturación,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: me cobraron dos veces la mensualidad de este mes. Gracias, quedó resuelto en minutos.",neutral,0.628819
+518,C0522,2026-06-01,facturación,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque el pago aparece rechazado aunque la tarjeta tiene cupo. Sigan así, muy buen servicio.",positive,0.766468
+519,C0523,2026-04-28,facturación,cerrado,De verdad estoy cansado de esto: me siguen cobrando un plan que ya cambié. Así no vale la pena seguir pagando.,negative,0.93241
+520,C0524,2026-01-27,facturación,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Tuve un inconveniente: no me aplicaron el descuento que me ofrecieron. Ya quedó solucionado, muchas gracias.",negative,0.460788
+521,C0527,2026-05-02,reproducción,abierto,"hola, me encanta la aplicacion. tuve un inconveniente: no me deja reproducir en el televisor. muy amables, todo funciono perfecto.",positive,0.445181
+522,C0530,2026-06-16,otro,cerrado,Es la tercera vez que escribo y nadie resuelve: no encuentro varios artistas que antes estaban en el catálogo. Así no vale la pena seguir pagando.,negative,0.91867
+523,C0531,2026-03-12,facturación,cerrado,"Hola, me encanta la aplicación. Les escribo porque el pago aparece rechazado aunque la tarjeta tiene cupo. Gracias, quedó resuelto en minutos.",positive,0.482779
+524,C0531,2026-03-09,facturación,cerrado,"buenas tardes, el pago aparece rechazado aunque la tarjeta tiene cupo. quedo atento a la respuesta.",neutral,0.776236
+525,C0531,2026-05-29,cuenta,cerrado,"Buenas, me pide verificar la cuenta cada vez que entro. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.802767
+526,C0532,2026-06-04,reproducción,abierto,"Hola, las canciones se quedan cargando y no reproducen. Agradezco la información.",negative,0.475619
+527,C0532,2026-04-13,reproducción,abierto,"estoy muy molesto, la aplicacion se cierra sola cuando abro una lista. asi no vale la pena seguir pagando.",negative,0.926967
+528,C0532,2026-01-27,facturación,cerrado,"Buen día, me cobraron dos veces la mensualidad de este mes. ¿Qué debo hacer?",neutral,0.664388
+529,C0533,2026-06-12,reproducción,cerrado,"Buenas tardes, las canciones se quedan cargando y no reproducen. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.896515
+530,C0533,2026-02-27,reproducción,cerrado,"Excelente atención la de ustedes. Tuve un inconveniente: la calidad del audio bajó mucho desde la última actualización. Ya quedó solucionado, muchas gracias.",neutral,0.492372
+531,C0533,2026-06-27,facturación,cerrado,"Buenas tardes, me siguen cobrando un plan que ya cambié. ¿Qué debo hacer?",neutral,0.581709
+532,C0534,2026-02-19,cuenta,cerrado,"Hola, me encanta la aplicación. Les escribo porque el plan familiar no me deja agregar a otra persona. Muy amables, todo funcionó perfecto.",positive,0.794586
+533,C0534,2026-04-05,reproducción,cerrado,"Buenas, la calidad del audio bajó mucho desde la última actualización. ¿Qué debo hacer?",neutral,0.538041
+534,C0539,2026-01-31,facturación,cerrado,"Gracias por responder tan rápido. Les escribo porque me llegó un cargo que no reconozco. Muy amables, todo funcionó perfecto.",positive,0.872146
+535,C0539,2026-04-17,otro,cerrado,"Hola, no encuentro varios artistas que antes estaban en el catálogo. Quedo atento a la respuesta.",neutral,0.637939
+536,C0541,2026-01-31,facturación,cerrado,"Cordial saludo, no me aplicaron el descuento que me ofrecieron. La atención fue amable, pero el problema sigue igual.",negative,0.778255
+537,C0543,2026-06-09,reproducción,cerrado,"Buenas tardes, la música se corta a mitad de las canciones. ¿Qué debo hacer?",negative,0.503911
+538,C0543,2026-04-22,otro,cerrado,"Cordial saludo, me sale publicidad aunque tengo un plan pago. La atención fue amable, pero el problema sigue igual.",negative,0.739111
+539,C0545,2026-01-15,reproducción,cerrado,"Buen día, la calidad del audio bajó mucho desde la última actualización. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.57617
+540,C0548,2026-02-27,reproducción,cerrado,"hola, llevo años con ustedes y estoy muy contento. les escribo porque las canciones se quedan cargando y no reproducen. ya quedo solucionado, muchas gracias.",positive,0.826278
+541,C0549,2026-04-04,facturación,abierto,"Buenas, no me ha llegado la factura de este mes. Agradezco la información.",negative,0.592611
+542,C0553,2026-05-16,facturación,cerrado,"Buenas tardes, el pago aparece rechazado aunque la tarjeta tiene cupo. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.867516
+543,C0553,2026-03-06,cuenta,cerrado,"Buenas, no me llega el correo para cambiar la contraseña. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.893988
+544,C0554,2026-04-22,cuenta,cerrado,"Buenas, no me llega el correo para cambiar la contraseña. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.737641
+545,C0555,2026-05-17,otro,abierto,"Buenas tardes, no me aparece la letra de las canciones. ¿Es un problema general o solo de mi cuenta?",negative,0.656747
+546,C0555,2026-05-19,otro,abierto,"Buenas tardes, no me aparece la letra de las canciones. Agradezco la información.",negative,0.63922
+547,C0555,2026-03-22,cuenta,cerrado,"Gracias por responder tan rápido. Les escribo porque no puedo cambiar el correo registrado. Ya quedó solucionado, muchas gracias.",neutral,0.46703
+548,C0557,2026-01-12,facturación,cerrado,"Gracias por responder tan rápido. Tuve un inconveniente: el pago aparece rechazado aunque la tarjeta tiene cupo. Sigan así, muy buen servicio.",neutral,0.466755
+549,C0558,2026-02-15,reproducción,cerrado,"Buen día, no me deja reproducir en el televisor. Agradezco la información.",negative,0.806063
+550,C0558,2026-03-28,facturación,abierto,"Estoy muy molesto, me cobraron dos veces la mensualidad de este mes. Estoy pensando en pasarme a otra plataforma.",negative,0.888663
+551,C0559,2026-03-02,facturación,cerrado,"QUÉ DECEPCIÓN, EL COBRO EN MI TARJETA NO COINCIDE CON EL VALOR DEL PLAN. PAGO TODOS LOS MESES PARA ESTO.",negative,0.923712
+552,C0559,2026-05-29,otro,cerrado,"buenas tardes, las recomendaciones no tienen nada que ver con lo que escucho. agradezco la informacion.",neutral,0.569316
+553,C0560,2026-02-21,reproducción,cerrado,"Gracias por responder tan rápido. Les escribo porque la música se corta a mitad de las canciones. Sigan así, muy buen servicio.",positive,0.800117
+554,C0561,2026-03-08,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: me cobraron dos veces la mensualidad de este mes!! Necesito una solución ya!!,negative,0.804103
+555,C0562,2026-05-24,facturación,cerrado,"estoy muy molesto, me llego un cargo que no reconozco. si no lo arreglan cancelo la suscripcion.",negative,0.904138
+556,C0562,2026-06-27,otro,cerrado,"Buen día, no me aparece la letra de las canciones. La atención fue amable, pero el problema sigue igual.",negative,0.780506
+557,C0562,2026-04-09,reproducción,abierto,"Buenas tardes, la aplicación se cierra sola cuando abro una lista. Quedo atento a la respuesta.",neutral,0.761612
+558,C0562,2026-04-23,reproducción,cerrado,"Ya no sé qué más hacer, la música se corta a mitad de las canciones. Espero que esta vez sí respondan.",negative,0.674585
+559,C0563,2026-06-02,otro,cerrado,Excelente atención la de ustedes. Les escribo porque el modo carro no se conecta por bluetooth. Mil gracias por la atención.,positive,0.654757
+560,C0564,2026-05-10,facturación,abierto,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: no me ha llegado la factura de este mes. Muy amables, todo funcionó perfecto.",neutral,0.433653
+561,C0565,2026-04-26,reproducción,abierto,"Hola, se me borraron las listas que tenía guardadas. ¿Qué debo hacer?",negative,0.725675
+562,C0565,2026-04-06,cuenta,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque no puedo cambiar el correo registrado. Mil gracias por la atención.",positive,0.535524
+563,C0565,2026-05-23,otro,cerrado,"Pésimo servicio, no encuentro varios artistas que antes estaban en el catálogo. Espero que esta vez sí respondan.",negative,0.93025
+564,C0565,2026-06-18,otro,cerrado,"Pésimo servicio, la aplicación consume mucha batería. Estoy pensando en pasarme a otra plataforma.",negative,0.932873
+565,C0566,2026-05-21,otro,cerrado,"Pésimo servicio, no me aparece la letra de las canciones. Muy mal.",negative,0.945531
+566,C0566,2026-03-18,otro,cerrado,"Inaceptable, el modo carro no se conecta por bluetooth. Pago todos los meses para esto.",negative,0.923475
+567,C0566,2026-06-13,reproducción,abierto,"Cordial saludo, la aplicación se cierra sola cuando abro una lista. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.872638
+568,C0571,2026-03-14,facturación,abierto,"Buen día, me siguen cobrando un plan que ya cambié. ¿Qué debo hacer?",neutral,0.521055
+569,C0574,2026-03-04,reproducción,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: la aplicación se cierra sola cuando abro una lista. Muy amables, todo funcionó perfecto.",positive,0.568265
+570,C0574,2026-03-22,otro,abierto,"Hola, me sale publicidad aunque tengo un plan pago. ¿Me pueden indicar cómo resolverlo?",neutral,0.629717
+571,C0576,2026-03-27,otro,abierto,"Hola, me encanta la aplicación. Les escribo porque no encuentro varios artistas que antes estaban en el catálogo. Ya quedó solucionado, muchas gracias.",positive,0.651711
+572,C0581,2026-01-17,reproducción,abierto,"Buen día, no me deja reproducir en el televisor. ¿Qué debo hacer?",negative,0.789964
+573,C0582,2026-05-20,reproducción,abierto,"Cordial saludo, la música se corta a mitad de las canciones. Gracias.",positive,0.652879
+574,C0583,2026-01-10,otro,cerrado,"Buenas, la aplicación consume mucha batería. Gracias.",negative,0.56339
+575,C0584,2026-05-02,facturación,cerrado,"Gracias por responder tan rápido. Les escribo porque no me aplicaron el descuento que me ofrecieron. Gracias, quedó resuelto en minutos.",negative,0.427519
+576,C0585,2026-04-18,cuenta,cerrado,"Cordial saludo, no encuentro cómo actualizar el medio de pago. ¿Me pueden indicar cómo resolverlo?",negative,0.567782
+577,C0587,2026-06-29,reproducción,cerrado,"Buenas tardes, la música se corta a mitad de las canciones. ¿Me pueden indicar cómo resolverlo?",neutral,0.631217
+578,C0588,2026-05-10,facturación,cerrado,Gracias por responder tan rápido. Les escribo porque el pago aparece rechazado aunque la tarjeta tiene cupo. Mil gracias por la atención.,neutral,0.634869
+579,C0589,2026-06-18,facturación,cerrado,"Ya no sé qué más hacer, el pago aparece rechazado aunque la tarjeta tiene cupo!! Nadie me da respuesta!!",negative,0.85355
+580,C0590,2026-01-24,facturación,cerrado,"Inaceptable, me llegó un cargo que no reconozco. Quiero que me devuelvan el dinero.",negative,0.887836
+581,C0590,2026-03-26,reproducción,cerrado,"Pésimo servicio, las canciones se quedan cargando y no reproducen. Quiero que me devuelvan el dinero.",negative,0.938159
+582,C0592,2026-06-27,reproducción,cerrado,De verdad estoy cansado de esto: las canciones se quedan cargando y no reproducen. Estoy pensando en pasarme a otra plataforma.,negative,0.872943
+583,C0594,2026-03-03,cuenta,abierto,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: aparece un dispositivo que no es mío en la cuenta. Gracias, quedó resuelto en minutos.",neutral,0.615397
+584,C0598,2026-01-07,facturación,cerrado,"Buenas, me cobraron dos veces la mensualidad de este mes. Quedo atento a la respuesta.",neutral,0.755351
+585,C0598,2026-01-15,cuenta,cerrado,"Hola, me pide verificar la cuenta cada vez que entro. Quedo atento a la respuesta.",neutral,0.737212
+586,C0599,2026-06-13,facturación,cerrado,"Hola, me encanta la aplicación. Les escribo porque el cobro en mi tarjeta no coincide con el valor del plan. Mil gracias por la atención.",neutral,0.58837
+587,C0600,2026-01-30,otro,cerrado,"Qué decepción, me llegan demasiadas notificaciones. Estoy pensando en pasarme a otra plataforma.",negative,0.941053
+588,C0603,2026-04-17,cuenta,abierto,"Buenas tardes, no encuentro cómo actualizar el medio de pago. Agradezco la información.",negative,0.552026
+589,C0606,2026-05-05,otro,cerrado,"Ya no sé qué más hacer, las recomendaciones no tienen nada que ver con lo que escucho!! Si no lo arreglan cancelo la suscripción!!",negative,0.854442
+590,C0607,2026-01-08,cuenta,cerrado,"Hola, no encuentro cómo actualizar el medio de pago. Gracias.",negative,0.592645
+591,C0607,2026-05-07,facturación,cerrado,"Buenas, me llegó un cargo que no reconozco. Quedo atento a la respuesta.",neutral,0.754363
+592,C0608,2026-05-17,facturación,abierto,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque me cobraron dos veces la mensualidad de este mes. Ya quedó solucionado, muchas gracias.",positive,0.851043
+593,C0609,2026-04-20,facturación,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Tuve un inconveniente: el pago aparece rechazado aunque la tarjeta tiene cupo. Gracias, quedó resuelto en minutos.",neutral,0.504418
+594,C0609,2026-05-30,otro,cerrado,"Buenas, me sale publicidad aunque tengo un plan pago. ¿Qué debo hacer?",neutral,0.597447
+595,C0610,2026-06-24,otro,cerrado,"Gracias por responder tan rápido. Les escribo porque la aplicación consume mucha batería. Ya quedó solucionado, muchas gracias.",positive,0.519554
+596,C0610,2026-02-22,facturación,cerrado,"Cordial saludo, me llegó un cargo que no reconozco. Gracias.",positive,0.791823
+597,C0610,2026-05-13,cuenta,cerrado,"Gracias por responder tan rápido. Tuve un inconveniente: aparece un dispositivo que no es mío en la cuenta. Muy amables, todo funcionó perfecto.",neutral,0.435192
+598,C0612,2026-06-25,reproducción,abierto,"Inaceptable, la calidad del audio bajó mucho desde la última actualización. Necesito una solución ya.",negative,0.852023
+599,C0612,2026-03-13,otro,cerrado,"ya no se que mas hacer, la aplicacion consume mucha bateria!! estoy pensando en pasarme a otra plataforma!!",negative,0.752505
+600,C0621,2026-06-06,facturación,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: me cobraron dos veces la mensualidad de este mes. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.665399
+601,C0621,2026-04-06,cuenta,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque no puedo cambiar el correo registrado. Mil gracias por la atención.",positive,0.535524
+602,C0621,2026-01-27,cuenta,cerrado,"Buenas, no encuentro cómo actualizar el medio de pago. ¿Qué debo hacer?",negative,0.592287
+603,C0622,2026-03-31,reproducción,cerrado,es la tercera vez que escribo y nadie resuelve: se me borraron las listas que tenia guardadas!! si no lo arreglan cancelo la suscripcion!!,negative,0.881341
+604,C0622,2026-01-28,otro,cerrado,"Inaceptable, no me aparece la letra de las canciones. Muy mal.",negative,0.952164
+605,C0623,2026-03-11,facturación,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: me cobraron dos veces la mensualidad de este mes. Sigan así, muy buen servicio.",positive,0.443779
+606,C0624,2026-01-26,reproducción,abierto,"Hola, llevo años con ustedes y estoy muy contento. Tuve un inconveniente: las canciones se quedan cargando y no reproducen. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.501405
+607,C0626,2026-01-05,facturación,cerrado,"Hola, me encanta la aplicación. Les escribo porque me siguen cobrando un plan que ya cambié. Gracias, quedó resuelto en minutos.",positive,0.704399
+608,C0627,2026-06-10,facturación,cerrado,"Buen día, el pago aparece rechazado aunque la tarjeta tiene cupo. Agradezco la información.",neutral,0.652344
+609,C0627,2026-06-24,reproducción,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque no me deja reproducir en el televisor. Gracias, quedó resuelto en minutos.",positive,0.698555
+610,C0630,2026-02-10,otro,abierto,"Cordial saludo, me sale publicidad aunque tengo un plan pago. La atención fue amable, pero el problema sigue igual.",negative,0.739111
+611,C0632,2026-04-04,otro,cerrado,"Hola, me encanta la aplicación. Les escribo porque las recomendaciones no tienen nada que ver con lo que escucho. Gracias, quedó resuelto en minutos.",positive,0.825339
+612,C0634,2026-01-25,cuenta,cerrado,"Ya no sé qué más hacer, no puedo iniciar sesión desde el celular nuevo!! Espero que esta vez sí respondan!!",negative,0.621978
+613,C0634,2026-04-20,otro,cerrado,"Hola, me sale publicidad aunque tengo un plan pago. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.800147
+614,C0634,2026-06-18,facturación,cerrado,Llevo días con el mismo problema: el cobro en mi tarjeta no coincide con el valor del plan. Estoy pensando en pasarme a otra plataforma.,negative,0.668866
+615,C0634,2026-05-13,otro,cerrado,"Otra vez lo mismo, no encuentro varios artistas que antes estaban en el catálogo. Estoy pensando en pasarme a otra plataforma.",negative,0.741687
+616,C0635,2026-01-29,otro,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque me sale publicidad aunque tengo un plan pago. Gracias, quedó resuelto en minutos.",positive,0.846361
+617,C0636,2026-06-21,otro,cerrado,"hola, no me aparece la letra de las canciones. gracias.",negative,0.718497
+618,C0637,2026-04-04,otro,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: la aplicación consume mucha batería. Mil gracias por la atención.",neutral,0.422173
+619,C0637,2026-04-10,cuenta,cerrado,"OTRA VEZ LO MISMO, NO PUEDO CAMBIAR EL CORREO REGISTRADO. ESPERO QUE ESTA VEZ SÍ RESPONDAN.",negative,0.884403
+620,C0640,2026-02-05,otro,abierto,"Inaceptable, no encuentro varios artistas que antes estaban en el catálogo. Quiero que me devuelvan el dinero.",negative,0.898932
+621,C0642,2026-03-26,otro,cerrado,"Gracias por responder tan rápido. Les escribo porque la aplicación consume mucha batería. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.674786
+622,C0643,2026-01-15,otro,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque no encuentro varios artistas que antes estaban en el catálogo. Ya quedó solucionado, muchas gracias.",neutral,0.518359
+623,C0647,2026-06-04,reproducción,cerrado,"Hola, me encanta la aplicación. Les escribo porque las descargas no funcionan sin conexión. Muy amables, todo funcionó perfecto.",positive,0.781863
+624,C0647,2026-05-05,facturación,cerrado,"Hola, una consulta: me llegó un cargo que no reconozco. Quedo atento a la respuesta.",neutral,0.817451
+625,C0647,2026-06-04,reproducción,cerrado,"Hola, una consulta: se me borraron las listas que tenía guardadas. ¿Qué debo hacer?",negative,0.628774
+626,C0649,2026-03-24,reproducción,cerrado,"Buenas, no me deja reproducir en el televisor. ¿Es un problema general o solo de mi cuenta?",negative,0.737597
+627,C0650,2026-03-20,reproducción,abierto,"Otra vez lo mismo, la aplicación se cierra sola cuando abro una lista. Espero que esta vez sí respondan.",negative,0.794777
+628,C0650,2026-05-23,cuenta,cerrado,De verdad estoy cansado de esto: no encuentro cómo actualizar el medio de pago. Quiero que me devuelvan el dinero.,negative,0.883484
+629,C0650,2026-03-25,cuenta,abierto,llevo dias con el mismo problema: no encuentro como actualizar el medio de pago. muy mal.,negative,0.915994
+630,C0650,2026-03-30,otro,cerrado,"ya no se que mas hacer, la aplicacion consume mucha bateria!! asi no vale la pena seguir pagando!!",negative,0.897496
+631,C0658,2026-06-23,facturación,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: el cobro en mi tarjeta no coincide con el valor del plan. Mil gracias por la atención.",neutral,0.497189
+632,C0659,2026-02-23,reproducción,cerrado,"Hola, no me deja reproducir en el televisor. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.906641
+633,C0659,2026-02-24,otro,cerrado,"OTRA VEZ LO MISMO, EL MODO CARRO NO SE CONECTA POR BLUETOOTH. NADIE ME DA RESPUESTA.",negative,0.840529
+634,C0660,2026-06-12,otro,abierto,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: me llegan demasiadas notificaciones. Mil gracias por la atención.",negative,0.500475
+635,C0661,2026-03-24,otro,cerrado,"Qué decepción, las recomendaciones no tienen nada que ver con lo que escucho!! Muy mal!!",negative,0.960167
+636,C0662,2026-06-04,facturación,cerrado,"Excelente atención la de ustedes. Les escribo porque me siguen cobrando un plan que ya cambié. Muy amables, todo funcionó perfecto.",positive,0.829869
+637,C0669,2026-06-16,otro,cerrado,Llevo días con el mismo problema: las recomendaciones no tienen nada que ver con lo que escucho. Si no lo arreglan cancelo la suscripción.,negative,0.740596
+638,C0669,2026-02-15,reproducción,cerrado,"Pésimo servicio, no me deja reproducir en el televisor. Pago todos los meses para esto.",negative,0.941142
+639,C0671,2026-02-16,otro,cerrado,"buenas tardes, me sale publicidad aunque tengo un plan pago. quedo atento a la respuesta.",neutral,0.793721
+640,C0672,2026-01-27,otro,abierto,"Cordial saludo, las recomendaciones no tienen nada que ver con lo que escucho. Agradezco la información.",positive,0.515207
+641,C0674,2026-06-20,reproducción,abierto,Gracias por responder tan rápido. Les escribo porque las descargas no funcionan sin conexión. Mil gracias por la atención.,neutral,0.5152
+642,C0675,2026-05-25,facturación,cerrado,"Cordial saludo, no me aplicaron el descuento que me ofrecieron. ¿Es un problema general o solo de mi cuenta?",negative,0.748061
+643,C0676,2026-02-05,facturación,cerrado,"Estoy muy molesto, el pago aparece rechazado aunque la tarjeta tiene cupo. Pago todos los meses para esto.",negative,0.898205
+644,C0677,2026-04-21,reproducción,abierto,"Estoy muy molesto, las descargas no funcionan sin conexión. Quiero que me devuelvan el dinero.",negative,0.898431
+645,C0677,2026-02-27,facturación,cerrado,"Otra vez lo mismo, me llegó un cargo que no reconozco!! Necesito una solución ya!!",negative,0.836172
+646,C0678,2026-02-11,otro,cerrado,"Buen día, me sale publicidad aunque tengo un plan pago. ¿Qué debo hacer?",neutral,0.586788
+647,C0679,2026-02-20,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque el plan familiar no me deja agregar a otra persona. Ya quedó solucionado, muchas gracias.",neutral,0.518281
+648,C0683,2026-05-03,otro,cerrado,"Buen día, me sale publicidad aunque tengo un plan pago. La atención fue amable, pero el problema sigue igual.",negative,0.736059
+649,C0684,2026-05-07,facturación,cerrado,"Hola, una consulta: me siguen cobrando un plan que ya cambié. Quedo atento a la respuesta.",neutral,0.796198
+650,C0684,2026-05-08,cuenta,cerrado,"Buen día, me pide verificar la cuenta cada vez que entro. Gracias.",neutral,0.725742
+651,C0690,2026-04-29,cuenta,cerrado,"Cordial saludo, aparece un dispositivo que no es mío en la cuenta. Quedo atento a la respuesta.",neutral,0.761727
+655,C0695,2026-01-16,facturación,cerrado,"inaceptable, me siguen cobrando un plan que ya cambie. asi no vale la pena seguir pagando.",negative,0.949213
+656,C0697,2026-02-08,reproducción,cerrado,"Pésimo servicio, las descargas no funcionan sin conexión. Así no vale la pena seguir pagando.",negative,0.952793
+657,C0700,2026-02-12,cuenta,abierto,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: no me llega el correo para cambiar la contraseña. Gracias, quedó resuelto en minutos.",negative,0.462677
+658,C0700,2026-04-26,cuenta,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque no me llega el correo para cambiar la contraseña. Ya quedó solucionado, muchas gracias.",positive,0.695043
+659,C0700,2026-02-26,reproducción,cerrado,"cordial saludo, no me deja reproducir en el televisor. es un problema general o solo de mi cuenta?",negative,0.679315
+660,C0701,2026-03-10,cuenta,cerrado,"ESTOY MUY MOLESTO, NO ME LLEGA EL CORREO PARA CAMBIAR LA CONTRASEÑA. ESTOY PENSANDO EN PASARME A OTRA PLATAFORMA.",negative,0.918941
+661,C0701,2026-06-12,cuenta,cerrado,"Buenas tardes, no puedo iniciar sesión desde el celular nuevo. La atención fue amable, pero el problema sigue igual.",negative,0.669838
+662,C0701,2026-03-01,otro,cerrado,"Estoy muy molesto, las recomendaciones no tienen nada que ver con lo que escucho. Si no lo arreglan cancelo la suscripción.",negative,0.886304
+663,C0702,2026-04-04,facturación,cerrado,"Buen día, me llegó un cargo que no reconozco. La atención fue amable, pero el problema sigue igual.",negative,0.600658
+664,C0702,2026-05-27,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: me llegó un cargo que no reconozco. Muy mal.,negative,0.951478
+665,C0702,2026-06-28,cuenta,abierto,"Estoy muy molesto, el plan familiar no me deja agregar a otra persona. Estoy pensando en pasarme a otra plataforma.",negative,0.869462
+666,C0703,2026-01-09,reproducción,cerrado,"Excelente atención la de ustedes. Tuve un inconveniente: las canciones se quedan cargando y no reproducen. Sigan así, muy buen servicio.",negative,0.477198
+667,C0703,2026-03-04,facturación,cerrado,"Hola, una consulta: el pago aparece rechazado aunque la tarjeta tiene cupo. ¿Qué debo hacer?",neutral,0.564669
+668,C0703,2026-01-17,otro,cerrado,"buen dia, primero que todo muy buen servicio. tuve un inconveniente: me llegan demasiadas notificaciones. ya quedo solucionado, muchas gracias.",positive,0.373603
+669,C0703,2026-02-23,reproducción,abierto,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: no me deja reproducir en el televisor. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",negative,0.488683
+670,C0703,2026-06-20,cuenta,cerrado,"Hola, me encanta la aplicación. Les escribo porque aparece un dispositivo que no es mío en la cuenta. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.857683
+671,C0704,2026-06-05,cuenta,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque el plan familiar no me deja agregar a otra persona. Ya quedó solucionado, muchas gracias.",positive,0.71797
+672,C0704,2026-01-12,reproducción,cerrado,"buen dia, primero que todo muy buen servicio. les escribo porque la musica se corta a mitad de las canciones. ya quedo solucionado, muchas gracias.",positive,0.719104
+673,C0706,2026-04-17,reproducción,cerrado,"Qué decepción, la calidad del audio bajó mucho desde la última actualización. Así no vale la pena seguir pagando.",negative,0.962776
+674,C0706,2026-05-14,reproducción,abierto,"Qué decepción, las descargas no funcionan sin conexión. Pago todos los meses para esto.",negative,0.944717
+675,C0707,2026-04-21,reproducción,cerrado,"Excelente atención la de ustedes. Les escribo porque las canciones se quedan cargando y no reproducen. Gracias, quedó resuelto en minutos.",positive,0.589049
+676,C0708,2026-02-04,facturación,abierto,De verdad estoy cansado de esto: el cobro en mi tarjeta no coincide con el valor del plan. Pago todos los meses para esto.,negative,0.87459
+677,C0710,2026-06-17,reproducción,cerrado,"Buen día, la música se corta a mitad de las canciones. Gracias.",neutral,0.518194
+678,C0712,2026-01-10,reproducción,abierto,"Excelente atención la de ustedes. Tuve un inconveniente: la calidad del audio bajó mucho desde la última actualización. Muy amables, todo funcionó perfecto.",positive,0.716223
+679,C0712,2026-05-03,reproducción,cerrado,"hola, una consulta: no me deja reproducir en el televisor. gracias.",negative,0.624363
+680,C0712,2026-01-11,facturación,abierto,"gracias por responder tan rapido. tuve un inconveniente: no me ha llegado la factura de este mes. muy amables, todo funciono perfecto.",neutral,0.407448
+681,C0713,2026-05-17,facturación,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: me llegó un cargo que no reconozco. Sigan así, muy buen servicio.",positive,0.423332
+682,C0715,2026-03-05,facturación,cerrado,Llevo días con el mismo problema: me llegó un cargo que no reconozco. Necesito una solución ya.,negative,0.750576
+683,C0716,2026-06-20,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: no puedo iniciar sesión desde el celular nuevo. Ya quedó solucionado, muchas gracias.",neutral,0.496534
+684,C0717,2026-04-10,otro,cerrado,"Pésimo servicio, no me aparece la letra de las canciones!! Estoy pensando en pasarme a otra plataforma!!",negative,0.923083
+685,C0717,2026-01-04,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: el pago aparece rechazado aunque la tarjeta tiene cupo. Espero que esta vez sí respondan.,negative,0.77787
+686,C0719,2026-04-02,cuenta,cerrado,"Buenas, el plan familiar no me deja agregar a otra persona. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.880254
+687,C0719,2026-01-09,facturación,cerrado,"Hola, me llegó un cargo que no reconozco. Agradezco la respuesta rápida, aunque no me solucionaron nada.",neutral,0.491289
+688,C0722,2026-01-03,otro,cerrado,"Ya no sé qué más hacer, las recomendaciones no tienen nada que ver con lo que escucho. Así no vale la pena seguir pagando.",negative,0.852027
+689,C0723,2026-01-19,reproducción,cerrado,"Buenas, las descargas no funcionan sin conexión. ¿Me pueden indicar cómo resolverlo?",negative,0.483523
+690,C0723,2026-03-11,otro,cerrado,"Hola, me encanta la aplicación. Tuve un inconveniente: las recomendaciones no tienen nada que ver con lo que escucho. Gracias, quedó resuelto en minutos.",neutral,0.559719
+691,C0724,2026-01-27,reproducción,cerrado,"Gracias por responder tan rápido. Les escribo porque las canciones se quedan cargando y no reproducen. Gracias, quedó resuelto en minutos.",positive,0.45138
+692,C0724,2026-03-05,cuenta,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque no puedo cambiar el correo registrado. Sigan así, muy buen servicio.",positive,0.741014
+693,C0724,2026-02-18,cuenta,cerrado,"buenas tardes, no me llega el correo para cambiar la contraseña. quedo atento a la respuesta.",negative,0.48401
+694,C0724,2026-01-10,cuenta,cerrado,"Hola, una consulta: me pide verificar la cuenta cada vez que entro. Gracias.",neutral,0.775177
+695,C0725,2026-04-06,otro,cerrado,de verdad estoy cansado de esto: las recomendaciones no tienen nada que ver con lo que escucho. si no lo arreglan cancelo la suscripcion.,negative,0.877026
+696,C0728,2026-01-27,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque no me llega el correo para cambiar la contraseña. Mil gracias por la atención.",neutral,0.592996
+697,C0728,2026-05-16,cuenta,cerrado,"Excelente atención la de ustedes. Les escribo porque no encuentro cómo actualizar el medio de pago. Ya quedó solucionado, muchas gracias.",positive,0.553627
+698,C0728,2026-03-29,reproducción,cerrado,"Buen día, la música se corta a mitad de las canciones. ¿Qué debo hacer?",negative,0.520662
+699,C0729,2026-04-22,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque no me llega el correo para cambiar la contraseña. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.520435
+700,C0729,2026-06-05,otro,abierto,"Excelente atención la de ustedes. Les escribo porque me sale publicidad aunque tengo un plan pago. Gracias, quedó resuelto en minutos.",positive,0.794207
+701,C0731,2026-06-29,cuenta,abierto,"Inaceptable, no puedo cambiar el correo registrado. Estoy pensando en pasarme a otra plataforma.",negative,0.87475
+702,C0731,2026-06-06,facturación,cerrado,"que decepcion, el pago aparece rechazado aunque la tarjeta tiene cupo. asi no vale la pena seguir pagando.",negative,0.943509
+703,C0735,2026-03-18,reproducción,cerrado,"cordial saludo, las descargas no funcionan sin conexion. es un problema general o solo de mi cuenta?",negative,0.597616
+704,C0736,2026-06-29,cuenta,cerrado,"Hola, me encanta la aplicación. Les escribo porque me pide verificar la cuenta cada vez que entro. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.843219
+705,C0736,2026-03-16,cuenta,cerrado,"Hola, el plan familiar no me deja agregar a otra persona. Agradezco la información.",negative,0.483276
+706,C0737,2026-04-16,reproducción,abierto,Llevo días con el mismo problema: la aplicación se cierra sola cuando abro una lista. Quiero que me devuelvan el dinero.,negative,0.845849
+707,C0737,2026-06-28,facturación,abierto,llevo dias con el mismo problema: el cobro en mi tarjeta no coincide con el valor del plan. estoy pensando en pasarme a otra plataforma.,negative,0.683755
+708,C0738,2026-06-14,cuenta,cerrado,"Buen día, no puedo cambiar el correo registrado. ¿Me pueden indicar cómo resolverlo?",neutral,0.521079
+709,C0740,2026-02-11,cuenta,cerrado,"Hola, no me llega el correo para cambiar la contraseña. ¿Me pueden indicar cómo resolverlo?",negative,0.557426
+710,C0742,2026-06-13,reproducción,cerrado,"Hola, la calidad del audio bajó mucho desde la última actualización. Gracias.",positive,0.70284
+711,C0742,2026-06-23,cuenta,cerrado,"Ya no sé qué más hacer, el plan familiar no me deja agregar a otra persona. Necesito una solución ya.",negative,0.793168
+712,C0742,2026-03-28,otro,cerrado,"Inaceptable, las recomendaciones no tienen nada que ver con lo que escucho. Si no lo arreglan cancelo la suscripción.",negative,0.895799
+713,C0742,2026-02-17,facturación,cerrado,"Buen día, me siguen cobrando un plan que ya cambié. Agradezco la información.",neutral,0.654154
+714,C0743,2026-04-16,reproducción,cerrado,"Inaceptable, no me deja reproducir en el televisor. Espero que esta vez sí respondan.",negative,0.92982
+715,C0743,2026-03-08,reproducción,cerrado,"Buenas tardes, las canciones se quedan cargando y no reproducen. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.896515
+716,C0743,2026-06-13,cuenta,cerrado,"Qué decepción, aparece un dispositivo que no es mío en la cuenta. Muy mal.",negative,0.958402
+717,C0744,2026-01-21,cuenta,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Tuve un inconveniente: aparece un dispositivo que no es mío en la cuenta. Muy amables, todo funcionó perfecto.",positive,0.711858
+718,C0745,2026-02-21,reproducción,cerrado,"Inaceptable, la música se corta a mitad de las canciones!! Nadie me da respuesta!!",negative,0.924628
+719,C0746,2026-03-04,otro,cerrado,"Cordial saludo, no encuentro varios artistas que antes estaban en el catálogo. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.630364
+720,C0747,2026-05-01,otro,cerrado,"Excelente atención la de ustedes. Tuve un inconveniente: las recomendaciones no tienen nada que ver con lo que escucho. Ya quedó solucionado, muchas gracias.",neutral,0.558836
+721,C0747,2026-01-24,cuenta,cerrado,"Hola, me encanta la aplicación. Tuve un inconveniente: no encuentro cómo actualizar el medio de pago. Mil gracias por la atención.",negative,0.49238
+722,C0747,2026-06-01,cuenta,abierto,"Buen día, no puedo iniciar sesión desde el celular nuevo. Gracias.",negative,0.621473
+723,C0748,2026-05-31,otro,cerrado,"PÉSIMO SERVICIO, NO ENCUENTRO VARIOS ARTISTAS QUE ANTES ESTABAN EN EL CATÁLOGO. SI NO LO ARREGLAN CANCELO LA SUSCRIPCIÓN.",negative,0.874185
+724,C0748,2026-03-07,facturación,cerrado,"que decepcion, me siguen cobrando un plan que ya cambie. quiero que me devuelvan el dinero.",negative,0.937649
+725,C0749,2026-05-06,otro,cerrado,"Hola, una consulta: me llegan demasiadas notificaciones. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.674591
+726,C0749,2026-03-04,facturación,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: me siguen cobrando un plan que ya cambié. Gracias, quedó resuelto en minutos.",neutral,0.630801
+727,C0755,2026-03-12,reproducción,cerrado,"Excelente atención la de ustedes. Les escribo porque la calidad del audio bajó mucho desde la última actualización. Sigan así, muy buen servicio.",positive,0.885245
+728,C0757,2026-06-09,reproducción,abierto,"Hola, se me borraron las listas que tenía guardadas. Agradezco la información.",negative,0.677629
+729,C0759,2026-03-07,cuenta,cerrado,"Buenas, aparece un dispositivo que no es mío en la cuenta. Gracias.",neutral,0.647305
+730,C0759,2026-05-29,otro,cerrado,gracias por responder tan rapido. tuve un inconveniente: no encuentro varios artistas que antes estaban en el catalogo. mil gracias por la atencion.,negative,0.709685
+731,C0760,2026-02-19,cuenta,cerrado,"Hola, no puedo iniciar sesión desde el celular nuevo. ¿Me pueden indicar cómo resolverlo?",negative,0.514355
+732,C0765,2026-01-31,otro,cerrado,"Buen día, la aplicación consume mucha batería. Quedo atento a la respuesta.",neutral,0.51413
+733,C0767,2026-06-25,cuenta,cerrado,"pesimo servicio, no me llega el correo para cambiar la contraseña. asi no vale la pena seguir pagando.",negative,0.94308
+734,C0768,2026-06-14,otro,abierto,De verdad estoy cansado de esto: no me aparece la letra de las canciones. Nadie me da respuesta.,negative,0.89757
+735,C0769,2026-04-24,otro,cerrado,"Inaceptable, el modo carro no se conecta por bluetooth. Quiero que me devuelvan el dinero.",negative,0.918088
+736,C0770,2026-04-09,facturación,cerrado,"Pésimo servicio, el pago aparece rechazado aunque la tarjeta tiene cupo. Quiero que me devuelvan el dinero.",negative,0.917114
+737,C0770,2026-02-11,cuenta,cerrado,"Inaceptable, me pide verificar la cuenta cada vez que entro. Así no vale la pena seguir pagando.",negative,0.948062
+738,C0772,2026-01-10,facturación,abierto,"Buenas, el cobro en mi tarjeta no coincide con el valor del plan. Agradezco la información.",neutral,0.494824
+739,C0772,2026-02-23,cuenta,cerrado,"YA NO SÉ QUÉ MÁS HACER, NO PUEDO CAMBIAR EL CORREO REGISTRADO. MUY MAL.",negative,0.916522
+740,C0774,2026-01-30,otro,cerrado,"Buen día, me llegan demasiadas notificaciones. Gracias.",positive,0.844149
+741,C0774,2026-02-27,facturación,abierto,"Cordial saludo, no me aplicaron el descuento que me ofrecieron. ¿Me pueden indicar cómo resolverlo?",negative,0.679273
+742,C0774,2026-04-20,facturación,cerrado,"Qué decepción, el pago aparece rechazado aunque la tarjeta tiene cupo. Así no vale la pena seguir pagando.",negative,0.954636
+743,C0774,2026-01-10,reproducción,cerrado,"Cordial saludo, se me borraron las listas que tenía guardadas. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.928354
+744,C0774,2026-03-30,cuenta,cerrado,De verdad estoy cansado de esto: no me llega el correo para cambiar la contraseña. Estoy pensando en pasarme a otra plataforma.,negative,0.865304
+745,C0774,2026-06-24,cuenta,cerrado,"Hola, el plan familiar no me deja agregar a otra persona. Gracias.",negative,0.580335
+746,C0775,2026-06-23,otro,cerrado,Excelente atención la de ustedes. Les escribo porque no encuentro varios artistas que antes estaban en el catálogo. Mil gracias por la atención.,positive,0.809421
+747,C0775,2026-03-27,reproducción,cerrado,"Excelente atención la de ustedes. Tuve un inconveniente: la aplicación se cierra sola cuando abro una lista. Ya quedó solucionado, muchas gracias.",neutral,0.487098
+748,C0775,2026-05-21,otro,cerrado,"Buenas, la aplicación consume mucha batería. Quedo atento a la respuesta.",neutral,0.544827
+749,C0776,2026-05-09,facturación,cerrado,LLEVO DÍAS CON EL MISMO PROBLEMA: EL PAGO APARECE RECHAZADO AUNQUE LA TARJETA TIENE CUPO. NECESITO UNA SOLUCIÓN YA.,negative,0.814139
+750,C0776,2026-04-29,facturación,cerrado,Llevo días con el mismo problema: me llegó un cargo que no reconozco!! Necesito una solución ya!!,negative,0.764124
+751,C0777,2026-06-22,facturación,abierto,"Hola, una consulta: el cobro en mi tarjeta no coincide con el valor del plan. Agradezco la información.",neutral,0.577355
+752,C0779,2026-03-28,cuenta,cerrado,"Buenas tardes, no encuentro cómo actualizar el medio de pago. ¿Qué debo hacer?",negative,0.583758
+753,C0781,2026-02-08,cuenta,abierto,De verdad estoy cansado de esto: no puedo cambiar el correo registrado. Si no lo arreglan cancelo la suscripción.,negative,0.890196
+754,C0782,2026-02-15,otro,cerrado,"Excelente atención la de ustedes. Les escribo porque la aplicación consume mucha batería. Sigan así, muy buen servicio.",positive,0.806163
+755,C0782,2026-01-05,facturación,cerrado,"Buenas tardes, el pago aparece rechazado aunque la tarjeta tiene cupo. Quedo atento a la respuesta.",neutral,0.764374
+756,C0782,2026-06-14,facturación,cerrado,"Buen día, no me aplicaron el descuento que me ofrecieron. ¿Es un problema general o solo de mi cuenta?",negative,0.725203
+757,C0783,2026-05-30,facturación,abierto,"Buenas tardes, me llegó un cargo que no reconozco. Agradezco la información.",neutral,0.636594
+758,C0784,2026-02-19,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque no puedo cambiar el correo registrado. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",neutral,0.470086
+759,C0785,2026-03-09,otro,abierto,"Hola, una consulta: la aplicación consume mucha batería. Agradezco la información.",neutral,0.611904
+760,C0786,2026-01-15,facturación,cerrado,"Pésimo servicio, me siguen cobrando un plan que ya cambié. Quiero que me devuelvan el dinero.",negative,0.937373
+761,C0786,2026-05-24,reproducción,abierto,"Qué decepción, la música se corta a mitad de las canciones. Quiero que me devuelvan el dinero.",negative,0.941885
+762,C0786,2026-05-04,facturación,cerrado,"Cordial saludo, me siguen cobrando un plan que ya cambié. ¿Es un problema general o solo de mi cuenta?",negative,0.494362
+763,C0787,2026-06-13,reproducción,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: las canciones se quedan cargando y no reproducen. Mil gracias por la atención.",negative,0.585459
+764,C0788,2026-04-08,reproducción,cerrado,ES LA TERCERA VEZ QUE ESCRIBO Y NADIE RESUELVE: LA CALIDAD DEL AUDIO BAJÓ MUCHO DESDE LA ÚLTIMA ACTUALIZACIÓN. ASÍ NO VALE LA PENA SEGUIR PAGANDO.,negative,0.8888
+765,C0788,2026-03-01,otro,cerrado,Es la tercera vez que escribo y nadie resuelve: las recomendaciones no tienen nada que ver con lo que escucho. Espero que esta vez sí respondan.,negative,0.572568
+766,C0788,2026-01-02,cuenta,cerrado,"Pésimo servicio, no encuentro cómo actualizar el medio de pago. Quiero que me devuelvan el dinero.",negative,0.91576
+767,C0788,2026-05-29,facturación,abierto,"Ya no sé qué más hacer, me siguen cobrando un plan que ya cambié. Muy mal.",negative,0.932531
+768,C0791,2026-05-06,otro,cerrado,"Cordial saludo, las recomendaciones no tienen nada que ver con lo que escucho. Quedo atento a la respuesta.",neutral,0.760793
+769,C0792,2026-02-07,otro,cerrado,"Buenas tardes, no encuentro varios artistas que antes estaban en el catálogo. Quedo atento a la respuesta.",neutral,0.640857
+770,C0792,2026-03-08,facturación,cerrado,"buen dia, me siguen cobrando un plan que ya cambie. gracias.",neutral,0.690393
+771,C0792,2026-01-10,cuenta,cerrado,"hola, una consulta: no encuentro como actualizar el medio de pago. la atencion fue amable, pero el problema sigue igual.",negative,0.615091
+772,C0792,2026-06-08,otro,cerrado,"Cordial saludo, me llegan demasiadas notificaciones. Agradezco la respuesta rápida, aunque no me solucionaron nada.",positive,0.377941
+773,C0792,2026-01-05,reproducción,cerrado,"Hola, me encanta la aplicación. Les escribo porque no me deja reproducir en el televisor. Ya quedó solucionado, muchas gracias.",positive,0.613296
+774,C0793,2026-04-16,cuenta,cerrado,"Cordial saludo, me pide verificar la cuenta cada vez que entro. ¿Es un problema general o solo de mi cuenta?",neutral,0.579615
+775,C0794,2026-01-24,facturación,cerrado,De verdad estoy cansado de esto: no me ha llegado la factura de este mes. Necesito una solución ya.,negative,0.896615
+776,C0794,2026-02-10,otro,cerrado,ES LA TERCERA VEZ QUE ESCRIBO Y NADIE RESUELVE: ME LLEGAN DEMASIADAS NOTIFICACIONES. ESPERO QUE ESTA VEZ SÍ RESPONDAN.,negative,0.875791
+777,C0794,2026-02-01,otro,cerrado,"Inaceptable, la aplicación consume mucha batería. Estoy pensando en pasarme a otra plataforma.",negative,0.882116
+778,C0795,2026-02-09,otro,cerrado,Es la tercera vez que escribo y nadie resuelve: no encuentro varios artistas que antes estaban en el catálogo. Espero que esta vez sí respondan.,negative,0.823966
+779,C0797,2026-01-25,reproducción,cerrado,"Hola, una consulta: la calidad del audio bajó mucho desde la última actualización. ¿Es un problema general o solo de mi cuenta?",negative,0.478999
+780,C0797,2026-05-27,facturación,cerrado,"Hola, el cobro en mi tarjeta no coincide con el valor del plan. Quedo atento a la respuesta.",neutral,0.660165
+781,C0797,2026-05-08,facturación,cerrado,Excelente atención la de ustedes. Les escribo porque me llegó un cargo que no reconozco. Mil gracias por la atención.,positive,0.858653
+782,C0798,2026-02-16,reproducción,abierto,Es la tercera vez que escribo y nadie resuelve: la aplicación se cierra sola cuando abro una lista. Pago todos los meses para esto.,negative,0.725148
+783,C0798,2026-06-25,facturación,abierto,"Otra vez lo mismo, el pago aparece rechazado aunque la tarjeta tiene cupo. Quiero que me devuelvan el dinero.",negative,0.827053
+784,C0798,2026-01-28,cuenta,cerrado,Es la tercera vez que escribo y nadie resuelve: me pide verificar la cuenta cada vez que entro!! Estoy pensando en pasarme a otra plataforma!!,negative,0.720678
+785,C0799,2026-02-01,cuenta,cerrado,"pesimo servicio, me pide verificar la cuenta cada vez que entro. asi no vale la pena seguir pagando.",negative,0.953205
+786,C0799,2026-02-18,facturación,cerrado,"buenas tardes, me cobraron dos veces la mensualidad de este mes. me pueden indicar como resolverlo?",neutral,0.720215
+787,C0799,2026-05-13,otro,cerrado,"Ya no sé qué más hacer, me llegan demasiadas notificaciones. Muy mal.",negative,0.926213
+788,C0800,2026-02-13,otro,cerrado,"Hola, me sale publicidad aunque tengo un plan pago. ¿Me pueden indicar cómo resolverlo?",neutral,0.629717
+789,C0800,2026-03-05,facturación,abierto,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque no me aplicaron el descuento que me ofrecieron. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",negative,0.408675
+790,C0801,2026-03-03,facturación,cerrado,"Hola, me encanta la aplicación. Tuve un inconveniente: no me ha llegado la factura de este mes. Gracias, quedó resuelto en minutos.",neutral,0.51378
+791,C0802,2026-05-20,otro,cerrado,"Cordial saludo, no me aparece la letra de las canciones. Quedo atento a la respuesta.",neutral,0.497178
+792,C0802,2026-03-06,cuenta,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque no encuentro cómo actualizar el medio de pago. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.810109
+793,C0803,2026-03-04,cuenta,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: no me llega el correo para cambiar la contraseña. Gracias, quedó resuelto en minutos.",negative,0.462677
+794,C0806,2026-04-05,otro,cerrado,"Estoy muy molesto, me llegan demasiadas notificaciones. Estoy pensando en pasarme a otra plataforma.",negative,0.881101
+795,C0806,2026-02-05,otro,cerrado,"Hola, no encuentro varios artistas que antes estaban en el catálogo. Agradezco la información.",negative,0.511028
+796,C0806,2026-05-24,cuenta,cerrado,"Qué decepción, no me llega el correo para cambiar la contraseña. Muy mal.",negative,0.952109
+797,C0806,2026-01-03,cuenta,cerrado,De verdad estoy cansado de esto: no encuentro cómo actualizar el medio de pago. Estoy pensando en pasarme a otra plataforma.,negative,0.850604
+798,C0808,2026-04-26,cuenta,cerrado,"Estoy muy molesto, no puedo cambiar el correo registrado!! Estoy pensando en pasarme a otra plataforma!!",negative,0.876123
+799,C0808,2026-01-28,otro,cerrado,llevo dias con el mismo problema: me llegan demasiadas notificaciones!! necesito una solucion ya!!,negative,0.787799
+800,C0810,2026-02-25,facturación,cerrado,"Hola, gracias por la ayuda de la vez pasada. Tuve un inconveniente: el pago aparece rechazado aunque la tarjeta tiene cupo. Gracias, quedó resuelto en minutos.",neutral,0.600092
+801,C0811,2026-05-29,otro,cerrado,"Hola, una consulta: el modo carro no se conecta por bluetooth. Gracias.",neutral,0.655016
+802,C0813,2026-01-05,facturación,cerrado,"Buen día, me cobraron dos veces la mensualidad de este mes. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.70833
+803,C0813,2026-05-05,otro,cerrado,"Cordial saludo, el modo carro no se conecta por bluetooth. ¿Qué debo hacer?",negative,0.620319
+804,C0814,2026-02-06,reproducción,cerrado,"Hola, la aplicación se cierra sola cuando abro una lista. ¿Me pueden indicar cómo resolverlo?",neutral,0.496992
+805,C0816,2026-04-07,facturación,cerrado,"buen dia, me cobraron dos veces la mensualidad de este mes. gracias.",neutral,0.555748
+806,C0817,2026-06-14,cuenta,cerrado,"OTRA VEZ LO MISMO, NO ME LLEGA EL CORREO PARA CAMBIAR LA CONTRASEÑA. ASÍ NO VALE LA PENA SEGUIR PAGANDO.",negative,0.908443
+807,C0818,2026-03-21,facturación,cerrado,"Otra vez lo mismo, me cobraron dos veces la mensualidad de este mes. Espero que esta vez sí respondan.",negative,0.737411
+808,C0818,2026-05-24,reproducción,cerrado,De verdad estoy cansado de esto: las descargas no funcionan sin conexión. Espero que esta vez sí respondan.,negative,0.888955
+809,C0818,2026-04-09,facturación,cerrado,"Inaceptable, el pago aparece rechazado aunque la tarjeta tiene cupo!! Si no lo arreglan cancelo la suscripción!!",negative,0.911699
+810,C0818,2026-04-25,otro,cerrado,Llevo días con el mismo problema: no encuentro varios artistas que antes estaban en el catálogo. Quiero que me devuelvan el dinero.,negative,0.80031
+811,C0819,2026-01-18,otro,cerrado,"Inaceptable, no me aparece la letra de las canciones. Pago todos los meses para esto.",negative,0.907898
+812,C0822,2026-06-16,cuenta,cerrado,"Hola, no encuentro cómo actualizar el medio de pago. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.857358
+813,C0823,2026-05-10,otro,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: no encuentro varios artistas que antes estaban en el catálogo. Ya quedó solucionado, muchas gracias.",neutral,0.379018
+814,C0824,2026-06-25,facturación,cerrado,"Hola, me llegó un cargo que no reconozco. Gracias.",neutral,0.734076
+815,C0827,2026-06-17,facturación,abierto,"Hola, el cobro en mi tarjeta no coincide con el valor del plan. Gracias.",neutral,0.611374
+816,C0828,2026-04-25,facturación,cerrado,"Cordial saludo, me llegó un cargo que no reconozco. ¿Qué debo hacer?",neutral,0.711686
+817,C0828,2026-04-13,reproducción,cerrado,De verdad estoy cansado de esto: la calidad del audio bajó mucho desde la última actualización. Necesito una solución ya.,negative,0.903228
+818,C0829,2026-01-23,otro,abierto,"Inaceptable, el modo carro no se conecta por bluetooth. Pago todos los meses para esto.",negative,0.923475
+819,C0830,2026-05-04,facturación,abierto,Llevo días con el mismo problema: el cobro en mi tarjeta no coincide con el valor del plan. Nadie me da respuesta.,negative,0.750705
+820,C0831,2026-03-19,otro,cerrado,"Buen día, las recomendaciones no tienen nada que ver con lo que escucho. ¿Me pueden indicar cómo resolverlo?",neutral,0.789668
+821,C0831,2026-03-28,facturación,cerrado,"Buen día, no me aplicaron el descuento que me ofrecieron. ¿Qué debo hacer?",negative,0.750854
+822,C0833,2026-03-25,cuenta,cerrado,"Excelente atención la de ustedes. Les escribo porque me pide verificar la cuenta cada vez que entro. Muy amables, todo funcionó perfecto.",positive,0.846918
+823,C0833,2026-01-26,cuenta,cerrado,"Excelente atención la de ustedes. Tuve un inconveniente: no puedo iniciar sesión desde el celular nuevo. Muy amables, todo funcionó perfecto.",positive,0.513658
+824,C0834,2026-03-24,otro,cerrado,"Cordial saludo, no me aparece la letra de las canciones. La atención fue amable, pero el problema sigue igual.",negative,0.793763
+825,C0835,2026-02-09,reproducción,cerrado,"Buen día, la aplicación se cierra sola cuando abro una lista. Gracias.",neutral,0.68411
+826,C0835,2026-03-31,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: no me ha llegado la factura de este mes. Nadie me da respuesta.,negative,0.818287
+827,C0838,2026-02-04,reproducción,cerrado,De verdad estoy cansado de esto: la aplicación se cierra sola cuando abro una lista. Necesito una solución ya.,negative,0.899634
+828,C0838,2026-01-27,otro,cerrado,"Cordial saludo, las recomendaciones no tienen nada que ver con lo que escucho. ¿Qué debo hacer?",neutral,0.773132
+829,C0840,2026-02-14,cuenta,cerrado,"Excelente atención la de ustedes. Tuve un inconveniente: no me llega el correo para cambiar la contraseña. Muy amables, todo funcionó perfecto.",positive,0.365934
+830,C0840,2026-02-11,reproducción,cerrado,"Hola, me encanta la aplicación. Les escribo porque las descargas no funcionan sin conexión. Muy amables, todo funcionó perfecto.",positive,0.781863
+831,C0841,2026-03-09,facturación,cerrado,"Buen día, me siguen cobrando un plan que ya cambié. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.636145
+832,C0841,2026-06-13,otro,abierto,"Hola, una consulta: no encuentro varios artistas que antes estaban en el catálogo. Agradezco la información.",neutral,0.495605
+833,C0841,2026-02-05,otro,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque no encuentro varios artistas que antes estaban en el catálogo. Gracias, quedó resuelto en minutos.",positive,0.747278
+834,C0842,2026-05-15,reproducción,cerrado,"Buenas tardes, la aplicación se cierra sola cuando abro una lista. Quedo atento a la respuesta.",neutral,0.761612
+835,C0844,2026-03-24,otro,cerrado,"Hola, una consulta: el modo carro no se conecta por bluetooth. ¿Me pueden indicar cómo resolverlo?",neutral,0.529423
+836,C0845,2026-04-29,cuenta,cerrado,"que decepcion, me pide verificar la cuenta cada vez que entro. muy mal.",negative,0.957658
+837,C0845,2026-02-07,cuenta,cerrado,De verdad estoy cansado de esto: no puedo cambiar el correo registrado. Estoy pensando en pasarme a otra plataforma.,negative,0.857304
+838,C0846,2026-01-24,cuenta,cerrado,"Ya no sé qué más hacer, no puedo iniciar sesión desde el celular nuevo. Estoy pensando en pasarme a otra plataforma.",negative,0.757635
+839,C0846,2026-03-09,reproducción,cerrado,"Estoy muy molesto, las canciones se quedan cargando y no reproducen. Necesito una solución ya.",negative,0.889061
+840,C0846,2026-06-20,otro,cerrado,"Qué decepción, las recomendaciones no tienen nada que ver con lo que escucho. Si no lo arreglan cancelo la suscripción.",negative,0.934151
+841,C0847,2026-06-07,facturación,abierto,"Ya no sé qué más hacer, el pago aparece rechazado aunque la tarjeta tiene cupo. Así no vale la pena seguir pagando.",negative,0.886982
+842,C0847,2026-02-27,facturación,cerrado,"ESTOY MUY MOLESTO, NO ME HA LLEGADO LA FACTURA DE ESTE MES. PAGO TODOS LOS MESES PARA ESTO.",negative,0.934001
+843,C0851,2026-04-26,reproducción,abierto,"Cordial saludo, la calidad del audio bajó mucho desde la última actualización. ¿Es un problema general o solo de mi cuenta?",negative,0.510589
+844,C0852,2026-02-04,facturación,cerrado,"buenas tardes, el cobro en mi tarjeta no coincide con el valor del plan. el asesor fue muy atento, lastima que la falla volvio a aparecer.",negative,0.894291
+845,C0852,2026-05-06,reproducción,abierto,"Gracias por responder tan rápido. Les escribo porque la aplicación se cierra sola cuando abro una lista. Muy amables, todo funcionó perfecto.",positive,0.844937
+846,C0853,2026-01-24,reproducción,abierto,"INACEPTABLE, NO ME DEJA REPRODUCIR EN EL TELEVISOR. SI NO LO ARREGLAN CANCELO LA SUSCRIPCIÓN.",negative,0.927238
+847,C0854,2026-06-09,cuenta,cerrado,"hola, una consulta: no puedo iniciar sesion desde el celular nuevo. la atencion fue amable, pero el problema sigue igual.",negative,0.619749
+848,C0854,2026-03-23,otro,abierto,"hola, una consulta: me llegan demasiadas notificaciones. el asesor fue muy atento, lastima que la falla volvio a aparecer.",negative,0.898159
+849,C0855,2026-02-28,cuenta,abierto,de verdad estoy cansado de esto: aparece un dispositivo que no es mio en la cuenta. quiero que me devuelvan el dinero.,negative,0.90932
+850,C0855,2026-06-28,facturación,cerrado,De verdad estoy cansado de esto: me llegó un cargo que no reconozco. Muy mal.,negative,0.954156
+851,C0855,2026-02-05,facturación,cerrado,"PÉSIMO SERVICIO, EL COBRO EN MI TARJETA NO COINCIDE CON EL VALOR DEL PLAN. NECESITO UNA SOLUCIÓN YA.",negative,0.893641
+852,C0855,2026-02-20,reproducción,cerrado,"Inaceptable, las descargas no funcionan sin conexión. Nadie me da respuesta.",negative,0.917784
+853,C0855,2026-04-19,reproducción,cerrado,"Estoy muy molesto, se me borraron las listas que tenía guardadas. Nadie me da respuesta.",negative,0.901052
+854,C0856,2026-04-08,otro,cerrado,"Gracias por responder tan rápido. Les escribo porque las recomendaciones no tienen nada que ver con lo que escucho. Ya quedó solucionado, muchas gracias.",positive,0.671786
+855,C0859,2026-05-10,facturación,abierto,"Hola, me encanta la aplicación. Les escribo porque el cobro en mi tarjeta no coincide con el valor del plan. Muy amables, todo funcionó perfecto.",positive,0.762554
+856,C0862,2026-03-14,cuenta,cerrado,"Hola, el plan familiar no me deja agregar a otra persona. Gracias.",negative,0.580335
+857,C0862,2026-02-06,facturación,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque no me ha llegado la factura de este mes. Muy amables, todo funcionó perfecto.",positive,0.89656
+858,C0862,2026-05-09,facturación,abierto,"Buen día, primero que todo muy buen servicio. Les escribo porque me siguen cobrando un plan que ya cambié. Muy amables, todo funcionó perfecto.",positive,0.839119
+859,C0862,2026-05-22,reproducción,cerrado,"Buenas, no me deja reproducir en el televisor. ¿Qué debo hacer?",negative,0.760847
+860,C0863,2026-05-11,facturación,cerrado,"Buenas tardes, el pago aparece rechazado aunque la tarjeta tiene cupo. ¿Es un problema general o solo de mi cuenta?",negative,0.54663
+861,C0864,2026-03-10,cuenta,abierto,De verdad estoy cansado de esto: no puedo iniciar sesión desde el celular nuevo. Espero que esta vez sí respondan.,negative,0.893185
+862,C0864,2026-04-09,reproducción,abierto,"Gracias por responder tan rápido. Les escribo porque las canciones se quedan cargando y no reproducen. Sigan así, muy buen servicio.",positive,0.619237
+863,C0864,2026-06-01,otro,cerrado,"Buen día, la aplicación consume mucha batería. Agradezco la información.",positive,0.515866
+864,C0865,2026-01-11,otro,cerrado,"Qué decepción, las recomendaciones no tienen nada que ver con lo que escucho. Si no lo arreglan cancelo la suscripción.",negative,0.934151
+865,C0866,2026-02-13,facturación,cerrado,"Cordial saludo, el cobro en mi tarjeta no coincide con el valor del plan. ¿Me pueden indicar cómo resolverlo?",negative,0.498349
+866,C0867,2026-01-18,otro,abierto,"PÉSIMO SERVICIO, NO ME APARECE LA LETRA DE LAS CANCIONES. ESPERO QUE ESTA VEZ SÍ RESPONDAN.",negative,0.896507
+867,C0868,2026-05-11,cuenta,abierto,"Buenas tardes, aparece un dispositivo que no es mío en la cuenta. Quedo atento a la respuesta.",neutral,0.782533
+868,C0870,2026-04-25,facturación,abierto,"Buenas tardes, no me ha llegado la factura de este mes. Gracias.",negative,0.588172
+869,C0871,2026-06-17,reproducción,cerrado,"Hola, una consulta: se me borraron las listas que tenía guardadas. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.88437
+870,C0871,2026-06-20,cuenta,abierto,"Gracias por responder tan rápido. Tuve un inconveniente: no encuentro cómo actualizar el medio de pago. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",neutral,0.532371
+871,C0871,2026-06-15,facturación,cerrado,"Buen día, me siguen cobrando un plan que ya cambié. Quedo atento a la respuesta.",neutral,0.770411
+872,C0872,2026-05-28,reproducción,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque las canciones se quedan cargando y no reproducen. Ya quedó solucionado, muchas gracias.",positive,0.708685
+873,C0872,2026-05-13,facturación,cerrado,"Pésimo servicio, me cobraron dos veces la mensualidad de este mes. Así no vale la pena seguir pagando.",negative,0.953251
+874,C0873,2026-01-11,otro,cerrado,"Otra vez lo mismo, no me aparece la letra de las canciones. Quiero que me devuelvan el dinero.",negative,0.851989
+875,C0873,2026-06-04,facturación,cerrado,"Buen día, el cobro en mi tarjeta no coincide con el valor del plan. ¿Es un problema general o solo de mi cuenta?",negative,0.538173
+876,C0873,2026-04-13,otro,cerrado,Llevo días con el mismo problema: las recomendaciones no tienen nada que ver con lo que escucho. Espero que esta vez sí respondan.,negative,0.599979
+877,C0874,2026-04-27,reproducción,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque las descargas no funcionan sin conexión. Gracias, quedó resuelto en minutos.",positive,0.67397
+878,C0878,2026-03-31,otro,cerrado,Llevo días con el mismo problema: me llegan demasiadas notificaciones. Quiero que me devuelvan el dinero.,negative,0.85339
+879,C0879,2026-04-14,cuenta,abierto,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: aparece un dispositivo que no es mío en la cuenta. Ya quedó solucionado, muchas gracias.",neutral,0.43853
+880,C0880,2026-04-14,facturación,abierto,"Hola, me encanta la aplicación. Tuve un inconveniente: no me ha llegado la factura de este mes. Ya quedó solucionado, muchas gracias.",neutral,0.495435
+881,C0880,2026-05-04,otro,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque no encuentro varios artistas que antes estaban en el catálogo. Muy amables, todo funcionó perfecto.",positive,0.908274
+882,C0880,2026-03-26,reproducción,cerrado,"buenas tardes, la aplicacion se cierra sola cuando abro una lista. agradezco la respuesta rapida, aunque no me solucionaron nada.",neutral,0.499564
+883,C0881,2026-01-02,facturación,cerrado,"Gracias por responder tan rápido. Les escribo porque no me aplicaron el descuento que me ofrecieron. Gracias, quedó resuelto en minutos.",negative,0.427519
+884,C0882,2026-03-27,facturación,cerrado,"Buenas, no me aplicaron el descuento que me ofrecieron. Agradezco la información.",negative,0.741965
+885,C0883,2026-05-18,cuenta,cerrado,"Hola, me encanta la aplicación. Tuve un inconveniente: aparece un dispositivo que no es mío en la cuenta. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.499634
+886,C0883,2026-05-04,reproducción,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque la calidad del audio bajó mucho desde la última actualización. Sigan así, muy buen servicio.",positive,0.83239
+887,C0884,2026-03-26,cuenta,abierto,"Hola, no puedo cambiar el correo registrado. Gracias.",neutral,0.510428
+888,C0884,2026-02-02,reproducción,cerrado,"Qué decepción, la música se corta a mitad de las canciones. Así no vale la pena seguir pagando.",negative,0.958335
+889,C0886,2026-03-18,facturación,cerrado,"hola, una consulta: me siguen cobrando un plan que ya cambie. es un problema general o solo de mi cuenta?",neutral,0.539331
+890,C0886,2026-06-06,cuenta,cerrado,"Pésimo servicio, no puedo cambiar el correo registrado. Pago todos los meses para esto.",negative,0.927304
+891,C0886,2026-01-02,reproducción,cerrado,"hola, me encanta la aplicacion. les escribo porque la aplicacion se cierra sola cuando abro una lista. lo comento solo para que lo tengan en cuenta, por lo demas todo excelente.",positive,0.81533
+892,C0886,2026-06-29,reproducción,abierto,"Buenas, no me deja reproducir en el televisor. Quedo atento a la respuesta.",negative,0.554284
+893,C0888,2026-05-16,reproducción,abierto,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque no me deja reproducir en el televisor. Mil gracias por la atención.",positive,0.72263
+894,C0889,2026-02-15,reproducción,cerrado,"Hola, se me borraron las listas que tenía guardadas. Gracias.",negative,0.773813
+895,C0889,2026-01-04,cuenta,cerrado,"Buen día, no encuentro cómo actualizar el medio de pago. Gracias.",negative,0.533568
+896,C0889,2026-06-13,reproducción,abierto,Llevo días con el mismo problema: la música se corta a mitad de las canciones. Pago todos los meses para esto.,negative,0.808877
+897,C0889,2026-03-23,facturación,cerrado,"Hola, una consulta: el cobro en mi tarjeta no coincide con el valor del plan. Gracias.",neutral,0.64101
+898,C0889,2026-04-27,otro,cerrado,"Hola, llevo años con ustedes y estoy muy contento. Les escribo porque no encuentro varios artistas que antes estaban en el catálogo. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.855657
+899,C0890,2026-02-26,otro,cerrado,"Cordial saludo, me sale publicidad aunque tengo un plan pago. Gracias.",positive,0.496651
+900,C0890,2026-01-06,reproducción,cerrado,"Buenas tardes, las descargas no funcionan sin conexión. Me gusta mucho el servicio, pero esto me tiene aburrido.",negative,0.864989
+901,C0890,2026-05-31,facturación,abierto,"Buen día, primero que todo muy buen servicio. Les escribo porque no me ha llegado la factura de este mes. Mil gracias por la atención.",positive,0.533691
+902,C0891,2026-01-10,cuenta,abierto,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: no me llega el correo para cambiar la contraseña. Sigan así, muy buen servicio.",negative,0.376971
+903,C0891,2026-02-21,facturación,cerrado,"Cordial saludo, me cobraron dos veces la mensualidad de este mes. ¿Qué debo hacer?",neutral,0.639081
+904,C0891,2026-06-12,reproducción,abierto,"Hola, me encanta la aplicación. Les escribo porque la música se corta a mitad de las canciones. Mil gracias por la atención.",positive,0.784164
+905,C0891,2026-02-05,otro,cerrado,"Hola, una consulta: el modo carro no se conecta por bluetooth. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.602451
+906,C0891,2026-03-09,reproducción,cerrado,"Excelente atención la de ustedes. Tuve un inconveniente: las descargas no funcionan sin conexión. Ya quedó solucionado, muchas gracias.",neutral,0.508067
+907,C0893,2026-03-27,cuenta,cerrado,"Cordial saludo, el plan familiar no me deja agregar a otra persona. La atención fue amable, pero el problema sigue igual.",negative,0.772153
+908,C0894,2026-01-28,reproducción,abierto,"QUÉ DECEPCIÓN, SE ME BORRARON LAS LISTAS QUE TENÍA GUARDADAS. ASÍ NO VALE LA PENA SEGUIR PAGANDO.",negative,0.942381
+909,C0895,2026-03-07,reproducción,cerrado,"Estoy muy molesto, no me deja reproducir en el televisor!! Muy mal!!",negative,0.946456
+910,C0895,2026-05-22,otro,cerrado,"Buenas tardes, me llegan demasiadas notificaciones. Gracias.",positive,0.685195
+911,C0896,2026-04-18,reproducción,cerrado,"Cordial saludo, la música se corta a mitad de las canciones. Quedo atento a la respuesta.",neutral,0.751133
+912,C0898,2026-06-13,facturación,cerrado,"Buen día, no me aplicaron el descuento que me ofrecieron. ¿Es un problema general o solo de mi cuenta?",negative,0.725203
+913,C0899,2026-06-10,cuenta,cerrado,"Pésimo servicio, no me llega el correo para cambiar la contraseña. Nadie me da respuesta.",negative,0.923058
+914,C0900,2026-04-18,otro,cerrado,De verdad estoy cansado de esto: no encuentro varios artistas que antes estaban en el catálogo. Muy mal.,negative,0.943602
+915,C0901,2026-05-21,otro,cerrado,"Hola, una consulta: el modo carro no se conecta por bluetooth. Quedo atento a la respuesta.",neutral,0.737048
+916,C0905,2026-05-30,cuenta,abierto,"Hola, una consulta: me pide verificar la cuenta cada vez que entro. ¿Es un problema general o solo de mi cuenta?",neutral,0.536153
+917,C0905,2026-04-09,cuenta,cerrado,"Hola, no puedo cambiar el correo registrado. Quedo atento a la respuesta.",neutral,0.724679
+918,C0906,2026-02-25,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque no me llega el correo para cambiar la contraseña. Mil gracias por la atención.",neutral,0.592996
+919,C0906,2026-01-08,cuenta,cerrado,"Gracias por responder tan rápido. Tuve un inconveniente: no me llega el correo para cambiar la contraseña. Ya quedó solucionado, muchas gracias.",negative,0.481236
+920,C0907,2026-02-10,facturación,cerrado,"Buenas tardes, no me aplicaron el descuento que me ofrecieron. Gracias.",negative,0.759597
+921,C0910,2026-01-15,facturación,cerrado,De verdad estoy cansado de esto: el pago aparece rechazado aunque la tarjeta tiene cupo. Estoy pensando en pasarme a otra plataforma.,negative,0.878619
+922,C0910,2026-06-28,cuenta,cerrado,"Qué decepción, me pide verificar la cuenta cada vez que entro. Muy mal.",negative,0.960043
+923,C0911,2026-04-30,facturación,cerrado,"Buen día, el pago aparece rechazado aunque la tarjeta tiene cupo. ¿Qué debo hacer?",neutral,0.488403
+924,C0913,2026-02-23,facturación,cerrado,"Estoy muy molesto, no me ha llegado la factura de este mes. Así no vale la pena seguir pagando.",negative,0.934561
+925,C0913,2026-03-05,reproducción,cerrado,"Inaceptable, la calidad del audio bajó mucho desde la última actualización!! Espero que esta vez sí respondan!!",positive,0.650381
+926,C0914,2026-03-11,cuenta,cerrado,"Ya no sé qué más hacer, el plan familiar no me deja agregar a otra persona!! Estoy pensando en pasarme a otra plataforma!!",negative,0.739247
+927,C0914,2026-06-27,facturación,cerrado,"YA NO SÉ QUÉ MÁS HACER, EL COBRO EN MI TARJETA NO COINCIDE CON EL VALOR DEL PLAN. PAGO TODOS LOS MESES PARA ESTO.",negative,0.832532
+928,C0914,2026-04-08,reproducción,cerrado,De verdad estoy cansado de esto: no me deja reproducir en el televisor. Nadie me da respuesta.,negative,0.918531
+929,C0917,2026-06-13,facturación,cerrado,De verdad estoy cansado de esto: me cobraron dos veces la mensualidad de este mes. Así no vale la pena seguir pagando.,negative,0.924067
+930,C0917,2026-01-03,reproducción,cerrado,"Ya no sé qué más hacer, no me deja reproducir en el televisor. Así no vale la pena seguir pagando.",negative,0.929953
+931,C0917,2026-03-27,otro,cerrado,Llevo días con el mismo problema: me sale publicidad aunque tengo un plan pago!! Muy mal!!,negative,0.923205
+932,C0921,2026-06-23,otro,cerrado,DE VERDAD ESTOY CANSADO DE ESTO: EL MODO CARRO NO SE CONECTA POR BLUETOOTH. PAGO TODOS LOS MESES PARA ESTO.,negative,0.915179
+933,C0922,2026-01-13,otro,cerrado,"buenas, la aplicacion consume mucha bateria. me pueden indicar como resolverlo?",negative,0.529074
+934,C0925,2026-03-19,cuenta,cerrado,"Hola, una consulta: no puedo cambiar el correo registrado. Agradezco la respuesta rápida, aunque no me solucionaron nada.",negative,0.629757
+935,C0927,2026-05-06,otro,cerrado,"Buenas tardes, me llegan demasiadas notificaciones. ¿Me pueden indicar cómo resolverlo?",neutral,0.505543
+936,C0927,2026-06-23,facturación,cerrado,"Buenas tardes, el cobro en mi tarjeta no coincide con el valor del plan. Agradezco la información.",neutral,0.534541
+937,C0929,2026-01-22,otro,cerrado,"Buen día, primero que todo muy buen servicio. Tuve un inconveniente: no me aparece la letra de las canciones. Mil gracias por la atención.",negative,0.563302
+938,C0933,2026-06-12,cuenta,cerrado,"Hola, gracias por la ayuda de la vez pasada. Les escribo porque no me llega el correo para cambiar la contraseña. Lo comento solo para que lo tengan en cuenta, por lo demás todo excelente.",positive,0.520435
+939,C0934,2026-01-13,reproducción,cerrado,"Hola, una consulta: no me deja reproducir en el televisor. ¿Es un problema general o solo de mi cuenta?",negative,0.661033
+940,C0934,2026-06-13,cuenta,cerrado,Llevo días con el mismo problema: no me llega el correo para cambiar la contraseña. Muy mal.,negative,0.914107
+941,C0935,2026-04-18,reproducción,cerrado,Excelente atención la de ustedes. Tuve un inconveniente: no me deja reproducir en el televisor. Mil gracias por la atención.,negative,0.603185
+942,C0935,2026-04-22,facturación,cerrado,"Hola, me encanta la aplicación. Les escribo porque me cobraron dos veces la mensualidad de este mes. Muy amables, todo funcionó perfecto.",positive,0.86004
+943,C0935,2026-01-06,facturación,cerrado,Es la tercera vez que escribo y nadie resuelve: el pago aparece rechazado aunque la tarjeta tiene cupo. Muy mal.,negative,0.931205
+944,C0937,2026-03-05,facturación,cerrado,"Buenas tardes, el cobro en mi tarjeta no coincide con el valor del plan. La atención fue amable, pero el problema sigue igual.",negative,0.616198
+945,C0937,2026-03-06,cuenta,cerrado,"Cordial saludo, no encuentro cómo actualizar el medio de pago. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.857965
+946,C0938,2026-06-03,cuenta,cerrado,"Estoy muy molesto, no encuentro cómo actualizar el medio de pago. Necesito una solución ya.",negative,0.860719
+947,C0939,2026-06-19,reproducción,abierto,"Pésimo servicio, se me borraron las listas que tenía guardadas. Quiero que me devuelvan el dinero.",negative,0.931355
+948,C0941,2026-04-30,reproducción,abierto,"Hola, se me borraron las listas que tenía guardadas. ¿Qué debo hacer?",negative,0.725675
+949,C0942,2026-01-24,otro,cerrado,"Cordial saludo, la aplicación consume mucha batería. Agradezco la información.",neutral,0.409678
+950,C0942,2026-03-27,reproducción,cerrado,"Hola, me encanta la aplicación. Tuve un inconveniente: no me deja reproducir en el televisor. Ya quedó solucionado, muchas gracias.",neutral,0.400932
+951,C0943,2026-06-18,cuenta,cerrado,"Hola, me encanta la aplicación. Les escribo porque no me llega el correo para cambiar la contraseña. Ya quedó solucionado, muchas gracias.",positive,0.57755
+952,C0946,2026-05-24,otro,cerrado,"inaceptable, la aplicacion consume mucha bateria. nadie me da respuesta.",negative,0.927338
+953,C0947,2026-05-28,otro,cerrado,"Buenas tardes, me llegan demasiadas notificaciones. La atención fue amable, pero el problema sigue igual.",negative,0.753308
+954,C0948,2026-04-12,reproducción,cerrado,"Buenas tardes, la aplicación se cierra sola cuando abro una lista. Gracias.",neutral,0.707787
+955,C0950,2026-04-04,otro,cerrado,"Hola, me llegan demasiadas notificaciones. ¿Me pueden indicar cómo resolverlo?",negative,0.480946
+956,C0954,2026-05-03,cuenta,cerrado,"gracias por responder tan rapido. les escribo porque no puedo iniciar sesion desde el celular nuevo. ya quedo solucionado, muchas gracias.",neutral,0.463876
+957,C0956,2026-01-16,reproducción,cerrado,"Buenas, la música se corta a mitad de las canciones. Quedo atento a la respuesta.",neutral,0.833934
+958,C0957,2026-01-10,facturación,abierto,"Buen día, el cobro en mi tarjeta no coincide con el valor del plan. ¿Me pueden indicar cómo resolverlo?",neutral,0.521034
+959,C0958,2026-01-09,facturación,cerrado,"Buenas, el pago aparece rechazado aunque la tarjeta tiene cupo. El asesor fue muy atento, lástima que la falla volvió a aparecer.",negative,0.859389
+960,C0959,2026-03-19,reproducción,abierto,llevo dias con el mismo problema: las canciones se quedan cargando y no reproducen. estoy pensando en pasarme a otra plataforma.,negative,0.760867
+961,C0959,2026-06-19,reproducción,cerrado,"Estoy muy molesto, se me borraron las listas que tenía guardadas. Muy mal.",negative,0.933231
+962,C0961,2026-05-28,facturación,abierto,"Hola, el pago aparece rechazado aunque la tarjeta tiene cupo. ¿Qué debo hacer?",negative,0.492634
+963,C0961,2026-03-22,otro,cerrado,"ESTOY MUY MOLESTO, EL MODO CARRO NO SE CONECTA POR BLUETOOTH. NADIE ME DA RESPUESTA.",negative,0.920134
+964,C0961,2026-02-02,facturación,cerrado,llevo dias con el mismo problema: me siguen cobrando un plan que ya cambie. pago todos los meses para esto.,negative,0.786992
+965,C0963,2026-03-19,cuenta,cerrado,"otra vez lo mismo, no encuentro como actualizar el medio de pago. espero que esta vez si respondan.",negative,0.711642
+966,C0963,2026-03-05,otro,abierto,"Inaceptable, no encuentro varios artistas que antes estaban en el catálogo. Pago todos los meses para esto.",negative,0.89906
+967,C0964,2026-06-18,reproducción,abierto,"Hola, se me borraron las listas que tenía guardadas. ¿Qué debo hacer?",negative,0.725675
+971,C0966,2026-03-10,otro,cerrado,"buen dia, me sale publicidad aunque tengo un plan pago. que debo hacer?",neutral,0.634888
+972,C0967,2026-05-19,otro,cerrado,"excelente atencion la de ustedes. les escribo porque no encuentro varios artistas que antes estaban en el catalogo. muy amables, todo funciono perfecto.",positive,0.852176
+973,C0968,2026-02-11,facturación,cerrado,"excelente atencion la de ustedes. les escribo porque me cobraron dos veces la mensualidad de este mes. sigan asi, muy buen servicio.",positive,0.736228
+974,C0968,2026-03-07,otro,cerrado,"Buen día, primero que todo muy buen servicio. Les escribo porque no me aparece la letra de las canciones. Gracias, quedó resuelto en minutos.",positive,0.699975
+975,C0969,2026-02-06,reproducción,cerrado,"Buenas, no me deja reproducir en el televisor. ¿Qué debo hacer?",negative,0.760847
+976,C0970,2026-04-07,facturación,cerrado,"estoy muy molesto, no me aplicaron el descuento que me ofrecieron. estoy pensando en pasarme a otra plataforma.",negative,0.894195
+977,C0970,2026-05-08,reproducción,abierto,"Otra vez lo mismo, la música se corta a mitad de las canciones. Si no lo arreglan cancelo la suscripción.",negative,0.822996
+978,C0970,2026-01-05,facturación,cerrado,De verdad estoy cansado de esto: el pago aparece rechazado aunque la tarjeta tiene cupo. Necesito una solución ya.,negative,0.889132
+979,C0971,2026-01-23,facturación,cerrado,De verdad estoy cansado de esto: el cobro en mi tarjeta no coincide con el valor del plan. Necesito una solución ya.,negative,0.873689
+980,C0980,2026-01-03,facturación,cerrado,"Gracias por responder tan rápido. Tuve un inconveniente: me cobraron dos veces la mensualidad de este mes. Sigan así, muy buen servicio.",neutral,0.478209
+981,C0981,2026-06-09,facturación,cerrado,"Buenas tardes, no me aplicaron el descuento que me ofrecieron. Quedo atento a la respuesta.",negative,0.583269
+982,C0983,2026-01-28,reproducción,cerrado,Gracias por responder tan rápido. Les escribo porque las canciones se quedan cargando y no reproducen. Mil gracias por la atención.,neutral,0.408244
+983,C0983,2026-02-02,facturación,cerrado,"buen dia, primero que todo muy buen servicio. les escribo porque me cobraron dos veces la mensualidad de este mes. mil gracias por la atencion.",positive,0.736778
+984,C0985,2026-01-06,reproducción,abierto,"Hola, me encanta la aplicación. Tuve un inconveniente: la música se corta a mitad de las canciones. Sigan así, muy buen servicio.",neutral,0.374984
+985,C0986,2026-01-17,facturación,cerrado,"Buenas tardes, el pago aparece rechazado aunque la tarjeta tiene cupo. Agradezco la información.",neutral,0.65492
+986,C0986,2026-02-22,otro,cerrado,"Hola, me encanta la aplicación. Les escribo porque el modo carro no se conecta por bluetooth. Muy amables, todo funcionó perfecto.",positive,0.78924
+987,C0989,2026-02-24,cuenta,cerrado,"Estoy muy molesto, no puedo cambiar el correo registrado. Pago todos los meses para esto.",negative,0.889235
+988,C0991,2026-05-26,facturación,cerrado,"Qué decepción, el pago aparece rechazado aunque la tarjeta tiene cupo. Nadie me da respuesta.",negative,0.94326
+989,C0993,2026-05-03,reproducción,cerrado,"Excelente atención la de ustedes. Tuve un inconveniente: las canciones se quedan cargando y no reproducen. Sigan así, muy buen servicio.",negative,0.477198
+990,C0994,2026-02-24,cuenta,cerrado,de verdad estoy cansado de esto: no puedo cambiar el correo registrado. asi no vale la pena seguir pagando.,negative,0.931261
+991,C0995,2026-01-13,cuenta,cerrado,"Estoy muy molesto, no puedo iniciar sesión desde el celular nuevo. Pago todos los meses para esto.",negative,0.903005
+992,C0995,2026-02-11,reproducción,cerrado,DE VERDAD ESTOY CANSADO DE ESTO: LA MÚSICA SE CORTA A MITAD DE LAS CANCIONES. ESPERO QUE ESTA VEZ SÍ RESPONDAN.,negative,0.934366
+993,C0995,2026-03-23,reproducción,abierto,"Cordial saludo, la música se corta a mitad de las canciones. La atención fue amable, pero el problema sigue igual.",negative,0.710797
+994,C0996,2026-03-08,otro,cerrado,"PÉSIMO SERVICIO, LAS RECOMENDACIONES NO TIENEN NADA QUE VER CON LO QUE ESCUCHO. QUIERO QUE ME DEVUELVAN EL DINERO.",negative,0.885055
+995,C0997,2026-04-19,facturación,cerrado,"Estoy muy molesto, el pago aparece rechazado aunque la tarjeta tiene cupo. Si no lo arreglan cancelo la suscripción.",negative,0.880501
+996,C0997,2026-04-22,otro,cerrado,"Inaceptable, las recomendaciones no tienen nada que ver con lo que escucho. Pago todos los meses para esto.",negative,0.876786
+997,C0997,2026-04-12,cuenta,cerrado,"Pésimo servicio, no me llega el correo para cambiar la contraseña. Pago todos los meses para esto.",negative,0.926514
+998,C0997,2026-06-04,facturación,cerrado,"Buenas tardes, el cobro en mi tarjeta no coincide con el valor del plan. ¿Qué debo hacer?",negative,0.497372
+999,C0999,2026-01-26,facturación,cerrado,"buen dia, el pago aparece rechazado aunque la tarjeta tiene cupo. que debo hacer?",neutral,0.530951
+1000,C0999,2026-06-24,reproducción,cerrado,"Pésimo servicio, la aplicación se cierra sola cuando abro una lista. Muy mal.",negative,0.951398
+1001,C1000,2026-05-15,otro,cerrado,Es la tercera vez que escribo y nadie resuelve: me sale publicidad aunque tengo un plan pago. Pago todos los meses para esto.,negative,0.544343
+1002,C1002,2026-05-03,otro,cerrado,"Cordial saludo, no me aparece la letra de las canciones. ¿Me pueden indicar cómo resolverlo?",negative,0.575318
+1003,C1003,2026-03-20,cuenta,cerrado,Llevo días con el mismo problema: me pide verificar la cuenta cada vez que entro!! Estoy pensando en pasarme a otra plataforma!!,negative,0.722915
